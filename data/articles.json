@@ -1,16 +1,7 @@
 {
-  "generatedAt": "2026-11-21T07:24:05.319Z",
+  "generatedAt": "2026-11-21T19:28:21.712Z",
   "articleCount": 600,
   "feedStatus": [
-    {
-      "name": "OTOTOY",
-      "category": "music",
-      "ok": false,
-      "usedUrl": null,
-      "errors": [
-        "https://ototoy.jp/rss → fetch failed"
-      ]
-    },
     {
       "name": "NHKニュース（主要）",
       "category": "news",
@@ -33,13 +24,6 @@
       "errors": []
     },
     {
-      "name": "樋口直哉（TravelingFoodLab.）",
-      "category": "cooking",
-      "ok": true,
-      "usedUrl": "https://note.com/travelingfoodlab/rss",
-      "errors": []
-    },
-    {
       "name": "NHKニュース（科学・文化）",
       "category": "news",
       "ok": true,
@@ -51,6 +35,13 @@
       "category": "cooking",
       "ok": true,
       "usedUrl": "https://news.cookpad.com/feeds/news.rss",
+      "errors": []
+    },
+    {
+      "name": "樋口直哉（TravelingFoodLab.）",
+      "category": "cooking",
+      "ok": true,
+      "usedUrl": "https://note.com/travelingfoodlab/rss",
       "errors": []
     },
     {
@@ -68,6 +59,13 @@
       "errors": []
     },
     {
+      "name": "4Gamer（乙女ゲーム関連）",
+      "category": "otome",
+      "ok": true,
+      "usedUrl": "https://www.4gamer.net/rss/index.xml",
+      "errors": []
+    },
+    {
       "name": "メシ通（ホットペッパーグルメ）",
       "category": "cooking",
       "ok": true,
@@ -82,59 +80,10 @@
       "errors": []
     },
     {
-      "name": "4Gamer（乙女ゲーム関連）",
-      "category": "otome",
-      "ok": true,
-      "usedUrl": "https://www.4gamer.net/rss/index.xml",
-      "errors": []
-    },
-    {
       "name": "sorae（宇宙・天文）",
       "category": "documentary",
       "ok": true,
       "usedUrl": "https://sorae.info/feed",
-      "errors": []
-    },
-    {
-      "name": "インサイド（乙女ゲーム関連）",
-      "category": "otome",
-      "ok": true,
-      "usedUrl": "https://www.inside-games.jp/rss20/index.rdf",
-      "errors": []
-    },
-    {
-      "name": "アニメ！アニメ！（乙女ゲーム関連）",
-      "category": "otome",
-      "ok": true,
-      "usedUrl": "https://animeanime.jp/rss20/index.rdf",
-      "errors": []
-    },
-    {
-      "name": "デイリーポータルZ",
-      "category": "documentary",
-      "ok": true,
-      "usedUrl": "https://dailyportalz.jp/feed/headline",
-      "errors": []
-    },
-    {
-      "name": "カラパイア",
-      "category": "documentary",
-      "ok": true,
-      "usedUrl": "https://karapaia.com/index.rdf",
-      "errors": []
-    },
-    {
-      "name": "CINRA",
-      "category": "culture",
-      "ok": true,
-      "usedUrl": "https://www.cinra.net/feed",
-      "errors": []
-    },
-    {
-      "name": "ナゾロジー",
-      "category": "documentary",
-      "ok": true,
-      "usedUrl": "https://nazology.kusuguru.co.jp/feed",
       "errors": []
     },
     {
@@ -145,10 +94,52 @@
       "errors": []
     },
     {
-      "name": "TOKION",
+      "name": "インサイド（乙女ゲーム関連）",
+      "category": "otome",
+      "ok": true,
+      "usedUrl": "https://www.inside-games.jp/rss20/index.rdf",
+      "errors": []
+    },
+    {
+      "name": "ナゾロジー",
+      "category": "documentary",
+      "ok": true,
+      "usedUrl": "https://nazology.kusuguru.co.jp/feed",
+      "errors": []
+    },
+    {
+      "name": "アニメ！アニメ！（乙女ゲーム関連）",
+      "category": "otome",
+      "ok": true,
+      "usedUrl": "https://animeanime.jp/rss20/index.rdf",
+      "errors": []
+    },
+    {
+      "name": "CINRA",
       "category": "culture",
       "ok": true,
-      "usedUrl": "https://tokion.jp/feed/",
+      "usedUrl": "https://www.cinra.net/feed",
+      "errors": []
+    },
+    {
+      "name": "カラパイア",
+      "category": "documentary",
+      "ok": true,
+      "usedUrl": "https://karapaia.com/index.rdf",
+      "errors": []
+    },
+    {
+      "name": "デイリーポータルZ",
+      "category": "documentary",
+      "ok": true,
+      "usedUrl": "https://dailyportalz.jp/feed/headline",
+      "errors": []
+    },
+    {
+      "name": "OTOTOY",
+      "category": "music",
+      "ok": true,
+      "usedUrl": "https://ototoy.jp/rss",
       "errors": []
     },
     {
@@ -159,10 +150,10 @@
       "errors": []
     },
     {
-      "name": "青い日記帳（美術展）",
+      "name": "TOKION",
       "category": "culture",
       "ok": true,
-      "usedUrl": "https://bluediary2.jugem.jp/?mode=rss",
+      "usedUrl": "https://tokion.jp/feed/",
       "errors": []
     },
     {
@@ -170,6 +161,13 @@
       "category": "culture",
       "ok": true,
       "usedUrl": "https://hon-hikidashi.jp/feed/",
+      "errors": []
+    },
+    {
+      "name": "青い日記帳（美術展）",
+      "category": "culture",
+      "ok": true,
+      "usedUrl": "https://bluediary2.jugem.jp/?mode=rss",
       "errors": []
     },
     {
@@ -182,6 +180,105 @@
   ],
   "articles": [
     {
+      "title": "松本伊代、『うたコン』オフショに近藤真彦ら著名人続々 M!LKと“ジャーニーポーズ”で記念撮影",
+      "url": "https://realsound.jp/2026/11/post-2591538.html",
+      "date": "2026-11-21T22:24:45.000Z",
+      "summary": "松本伊代が、11月17日に出演した『うたコン』（NHK総合）のオフショットを自身のInstagramに投稿している。 松本は「センチメンタル・ジャーニー」を歌唱。「とてもとてもテンション上がる曲ばかり！楽しい生放送で",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "Furui Riho、新曲「おかえり」配信リリース 90年代の空気をまとった自身初の冬ソングに",
+      "url": "https://realsound.jp/2026/11/post-2591406.html",
+      "date": "2026-11-21T22:00:06.000Z",
+      "summary": "Furui Rihoが、新曲「おかえり」を12月2日に配信リリースする。 本作は、90年代を想起させるポップネスに、ゴスペルの温かな響きを取り入れた現代的なウインターソング。“何者でもない自分でも、そのまま受け入れて",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "パンテラのフィル・アンセルモ擁するDOWN 「They Walk The Night」のミュージックビデオ公開",
+      "url": "https://amass.jp/193165/",
+      "date": "2026-11-21T21:49:00.000Z",
+      "summary": "パンテラのフィル・アンセルモ擁するDOWNは「They Walk The Night」のミュージックビデオ公開。この曲は、12年ぶりの新曲群となる最新スタジオ・アルバム『Volume V』に収録 https://amass.jp/193165/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "インスパイラル・カーペッツ 12年ぶりの新アルバムから「By Your Side」のMV公開",
+      "url": "https://amass.jp/193164/",
+      "date": "2026-11-21T21:45:00.000Z",
+      "summary": "インスパイラル・カーペッツ（Inspiral Carpets）は12年ぶりとなる新スタジオ・アルバム『Burn Like The Sun』から新曲「By Your Side」をリリース。ミュージックビデオが公開されています。アルバムは2027年1月発売 https://amass.jp/193164/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "U2 SiriusXMセッションから「Can't Stop Us Now」のライヴ映像公開",
+      "url": "https://amass.jp/193163/",
+      "date": "2026-11-21T21:40:00.000Z",
+      "summary": "U2は、北米のラジオ局SiriusXMの特別番組のために披露したパフォーマンスから、最新アルバム『Carnaval de Luz』収録曲「Can't Stop Us Now」のオフィシャル・ライヴ映像を公開 https://amass.jp/193163/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "オフスプリング 新ライヴ・アルバム『Just The Punk Stuff (Live At The Stone Pony)』発売 ライヴ映像1曲あり",
+      "url": "https://amass.jp/193162/",
+      "date": "2026-11-21T21:30:00.000Z",
+      "summary": "オフスプリングは新ライヴ・アルバム『Just The Punk Stuff (Live At The Stone Pony)』を2027年1月発売。9月18日ニュージャージー州アズベリー・パーク公演より計13曲収録。ライヴ映像1曲あり https://amass.jp/193162/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "U.D.O. 新曲「The Sky Is The Limit」のミュージックビデオ公開",
+      "url": "https://amass.jp/193161/",
+      "date": "2026-11-21T21:22:00.000Z",
+      "summary": "元アクセプトのウド・ダークシュナイダーが率いるU.D.O.。新曲「The Sky Is The Limit」リリース。ミュージックビデオが公開されています。この曲は2027年1月発売の新スタジオ・アルバム『Voodoo Ranger』に収録 https://amass.jp/193161/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "イエス『Fragile』のオープンリール・テープ限定発売",
+      "url": "https://amass.jp/193160/",
+      "date": "2026-11-21T21:19:00.000Z",
+      "summary": "アナログレコードやカセットテープに続いて復活するのはオープンリール・テープ？ Rhino High Fidelityは、イエス『Fragile』のオープンリール・テープを限定発売。約48、000円。350本限定 https://amass.jp/193160/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "忘れらんねえよ、約3年ぶりフルアルバム『笑ったら殺すぞ』リリース 「なんもねえ」など全10曲収録",
+      "url": "https://realsound.jp/2026/11/post-2591397.html",
+      "date": "2026-11-21T21:00:24.000Z",
+      "summary": "忘れらんねえよが、ニューアルバム『笑ったら殺すぞ』を2027年2月24日にリリースする。 約3年ぶりのフルアルバムとなる本作には、シングル「たりないか、」やTVアニメ『ヤニねこ』OPテーマ「なんもねえ」のほか、新曲8",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "My Hair is Bad、情けなさもむき出しに闘い続ける生き様 『ノーブルホームランツアー』Zepp羽田公演に観たロックバンドたる姿",
+      "url": "https://realsound.jp/2026/11/post-2591327.html",
+      "date": "2026-11-21T18:00:06.000Z",
+      "summary": "My Hair is Badが、最新アルバム『cats』を携えた約10ケ月にわたる全国ツアー『ノーブルホームランツアー』を開催中だ。本稿では、そのZepp編のラストとなる11月7日に行われた東京・Zepp Haneda(TOKYO)公演の模様をレポートする。",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "ナイル・ロジャース、レベッカ・ファーガソンを迎え「The Christmas Song」カバー MVも公開",
+      "url": "https://realsound.jp/2026/11/post-2591470.html",
+      "date": "2026-11-21T17:39:27.000Z",
+      "summary": "ナイル・ロジャースが、ニューシングル「The Christmas Song」を配信リリース。また、あわせてMVも公開となった。 Nile Rodgers x Rebecca Ferguson \"The Christma",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
       "title": "こっちのけんと×青春ヶ丘俊光、Veats Shibuyaで2マンライブ『緑縁』開催 コラボステージも",
       "url": "https://realsound.jp/2026/11/post-2591388.html",
       "date": "2026-11-21T15:00:36.000Z",
@@ -189,6 +286,15 @@
       "source": "リアルサウンド",
       "sourceHomepage": "https://realsound.jp/",
       "category": "music"
+    },
+    {
+      "title": "今年も発売！「東京駅周辺美術館共通券2027」",
+      "url": "https://bluediary2.jugem.jp/?eid=8258",
+      "date": "2026-11-21T13:43:00.000Z",
+      "summary": "毎年恒例となった「東京駅周辺美術館共通券」が、2027年も発売されることになりました。 https://6museums.tokyo/ticket.html 東京駅周辺には、日本美術から西洋美術、近現代美術まで、さまざまなジャンルの展覧会を楽しめる美術館が集まっています。 そんな個...",
+      "source": "青い日記帳（美術展）",
+      "sourceHomepage": "https://bluediary2.jugem.jp/",
+      "category": "culture"
     },
     {
       "title": "Fujii Kaze、『ピアノリサイタル』Day2もYouTube生中継決定 初日の最大同接は約66万人に",
@@ -200,6 +306,42 @@
       "category": "music"
     },
     {
+      "title": "Trivium、ダークで壮大な新ALリリース",
+      "url": "https://ototoy.jp/news/132909",
+      "date": "2026-11-21T13:00:00.000Z",
+      "summary": "Triviumが2026年11月20日(金)にニューアルバム『Crown In The Grave』をリリースした",
+      "source": "OTOTOY",
+      "sourceHomepage": "https://ototoy.jp/news/",
+      "category": "music"
+    },
+    {
+      "title": "Amie Blu、繊細でダークな新曲リリース",
+      "url": "https://ototoy.jp/news/132908",
+      "date": "2026-11-21T13:00:00.000Z",
+      "summary": "Amie Bluが2026年11月20日(金)にニューシングル「underneath」をリリースした",
+      "source": "OTOTOY",
+      "sourceHomepage": "https://ototoy.jp/news/",
+      "category": "music"
+    },
+    {
+      "title": "Saweetie、2曲入りの新SG「details」リリース",
+      "url": "https://ototoy.jp/news/132907",
+      "date": "2026-11-21T13:00:00.000Z",
+      "summary": "Saweetieが2026年11月20日(金)にニューシングル「details」をリリースした",
+      "source": "OTOTOY",
+      "sourceHomepage": "https://ototoy.jp/news/",
+      "category": "music"
+    },
+    {
+      "title": "史上初の緑色を含む、「白色矮星」の多様な色が判明 ただし97%は白色",
+      "url": "https://sorae.info/astronomy/20261121-color-of-white-dwarf.html",
+      "date": "2026-11-21T12:47:20.000Z",
+      "summary": "天体はどのような色をして見えるのでしょうか。簡単な質問に見えますが、実際には検討しなければならない点がたくさんあります。特に一部の天体のカテゴリーでは、あまり色の研究がされていないようなものもあります。 ウォーリック大学…",
+      "source": "sorae（宇宙・天文）",
+      "sourceHomepage": "https://sorae.info/",
+      "category": "documentary"
+    },
+    {
       "title": "指原莉乃、アイドル史に残した“プロデューサー”としての足跡 大きな愛とふたつの視点 34歳の誕生日を機に考える真価",
       "url": "https://realsound.jp/2026/11/post-2590960.html",
       "date": "2026-11-21T12:00:21.000Z",
@@ -207,6 +349,195 @@
       "source": "リアルサウンド",
       "sourceHomepage": "https://realsound.jp/",
       "category": "music"
+    },
+    {
+      "title": "健康に良いと思われがちなケトン食にも、やり方しだいで炎症を招く落とし穴があった",
+      "url": "https://nazology.kusuguru.co.jp/archives/209568",
+      "date": "2026-11-21T12:00:00.000Z",
+      "summary": "炭水化物をぐっと減らし、そのぶん脂肪をたっぷりとる「ケトン食」。 体は糖が足りなくなると、脂肪を主な燃料に切り替えます。 この状態を「ケトーシス」と呼び、ケトン食はわざとこの状態を作り出す食べ方です。 今ではダイエット法として知られていますが、もともとはてんかんの治療のために考え出されたものでした。 そのため、ほかの病気の治療にも使えないかと、研究者たちの関心を集めています。 ところが、ケトン食と体の「炎症」の関係については、研究ごとに",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "猫と人間の顔が入れ替わってしまう奇妙な症例。脳手術後の男性のケース",
+      "url": "https://karapaia.com/archives/639151.html",
+      "date": "2026-11-21T11:40:00.000Z",
+      "summary": "アメリカで奇妙な症例が報告された。2年前に脳の手術を受けた男性は、朝一番に飼い猫の顔を見た後に人に会うと、その人の目が猫目になり、顔に猫の特徴が現れて見えるという。逆に、朝一番に人の顔を見た場合は、飼い猫の目がその人の目に見える。ダートマス大学などの研究チームによると…",
+      "source": "カラパイア",
+      "sourceHomepage": "https://karapaia.com/",
+      "category": "documentary"
+    },
+    {
+      "title": "台湾ProLogium、宇宙機・月面インフラ向け電池パック「Battery Pack 2.0」の設計構想を発表",
+      "url": "https://sorae.info/biz/20261121-prologium-battery-pack.html",
+      "date": "2026-11-21T11:31:40.000Z",
+      "summary": "台湾の次世代電池メーカーProLogium（プロロジウム）は現地時間2026年11月20日、宇宙機や月面インフラでの利用を想定した電池パックの設計構想「Battery Pack 2.0」を発表しました。NASA（アメリカ…",
+      "source": "sorae（宇宙・天文）",
+      "sourceHomepage": "https://sorae.info/",
+      "category": "documentary"
+    },
+    {
+      "title": "780人絶賛レシピも！フライパンひとつで旬の魚がご飯どろぼうに",
+      "url": "https://news.cookpad.com/articles/67258",
+      "date": "2026-11-21T11:00:00.000Z",
+      "summary": "冬は寒さで身が引き締まり、魚がいちばんおいしい季節！今回はフライパンひとつで作れる、カレイやメカジキ、タラなど冬が旬の魚のおかずを集めました。魚に片栗粉をまぶして焼くので、表面は香ばしく身はふっ...",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "ローマ時代の溝に残された「数千個のカエルの骨」はフクロウなどの食べ残しだったようだ",
+      "url": "https://nazology.kusuguru.co.jp/archives/209758",
+      "date": "2026-11-21T11:00:00.000Z",
+      "summary": "英国のボーンマス大学（Bournemouth University）などで行われた研究によって、イングランド東部の遺跡で、長さ20mほどの溝一本に集まった9135点の骨が、人の捨てたゴミではなく鳥たちの食べ残しで、最有力の候補はコミミズクというフクロウだと分かりました。骨の大半は、ヨーロッパアカガエル（Common frog）です。 研究チームが読んだのは、骨に残った胃液の溶け跡と壊れ方です。溝の端から端まで取り分けた骨を一点ずつ記録し",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "「頼もしいわあ～～っ」脱獄囚を倒し村の英雄となった万吉！女子たちは黄色い声援を浴びせて…『男一匹ガキ大将』【#6】",
+      "url": "https://hon-hikidashi.jp/book-person/223780/",
+      "date": "2026-11-21T10:45:52.000Z",
+      "summary": "集英社より、 「本宮ひろ志漫画大全集」『男一匹ガキ大将』第1巻～第8巻 が11月19日（木）に発売されました。 三度の飯よりケンカが好きな戸川万吉は、東京から療養の為にやって来た少女・岡野友子と仲良くなります。しかし、友子はある日、脱獄囚に誘拐されてしまいます。 今回は、第1話～第3話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygoogle || [",
+      "source": "ほんのひきだし（本・出版）",
+      "sourceHomepage": "https://hon-hikidashi.jp/",
+      "category": "culture"
+    },
+    {
+      "title": "いつも頼れる人がいるとまわりが手を抜きやすくなる",
+      "url": "https://nazology.kusuguru.co.jp/archives/209447",
+      "date": "2026-11-21T10:30:00.000Z",
+      "summary": "周りが協力しようとしまいと、自分だけは必ず手を貸す。 そんな「ぶれない協力者」がいるチームは、心強く感じられるものです。 実際、こうした人がわずかにいるだけで、集団全体が協力に傾くという研究も報告されてきました。 ところが、一定の人数がそろわなければすべての努力が無駄になる場面では、話はそう単純ではないようです。 いつも頼れる人がいることで、チームに「ある落とし穴」が生まれることがあるといいます。 その落とし穴とは、いったい何なのでしょ",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "鶏むねはそのまま炊飯器にどーん！朝セットして帰宅後の作業時間は0分の洗い物激減レシピ",
+      "url": "https://news.cookpad.com/articles/67102",
+      "date": "2026-11-21T10:00:00.000Z",
+      "summary": "仕事終わりや子育ての合間、「今日はもう料理をしたくない」という日に。SNS総フォロワー50万人超の炊飯系男子（Rice Boy）さんによる『ほったらかし炊飯器レシピ - 帰宅後作業時間0分！-』（ワニブックス刊）は、朝セットしておけば夜の作業時間0分でごはんが完成する炊飯器レシピ集。鶏むね肉を丸ごと炊く\"鶏のせごはん\"と、ランチに持っていきたいおにぎりをご紹介します。",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "まさかの年齢に仰天！飛行機で隣に座ったイケメン外国人に言い寄られて…『バカ女26時』【#13】",
+      "url": "https://hon-hikidashi.jp/book-person/221219/",
+      "date": "2026-11-21T09:50:12.000Z",
+      "summary": "集英社より、 『バカ女26時』第4巻 が11月18日（水）に発売されました。 学生時代から正反対の存在だったアツコとユリ。久々に再会した同窓会の後、2人は深夜のファミレスで話し込んでいました。それは、同窓会でユリの秘密を知ったアツコが起こした、ある行動についてでした。 今回は、第1話～第3話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygoogle |",
+      "source": "ほんのひきだし（本・出版）",
+      "sourceHomepage": "https://hon-hikidashi.jp/",
+      "category": "culture"
+    },
+    {
+      "title": "「早く消さなければ…」火のついた爆薬がすぐそこに！万吉を救いたい少女は必死になって…『男一匹ガキ大将』【#5】",
+      "url": "https://hon-hikidashi.jp/book-person/223779/",
+      "date": "2026-11-21T09:45:51.000Z",
+      "summary": "集英社より、 「本宮ひろ志漫画大全集」『男一匹ガキ大将』第1巻～第8巻 が11月19日（木）に発売されました。 三度の飯よりケンカが好きな戸川万吉は、東京から療養の為にやって来た少女・岡野友子と仲良くなります。しかし、友子はある日、脱獄囚に誘拐されてしまいます。 今回は、第1話～第3話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygoogle || [",
+      "source": "ほんのひきだし（本・出版）",
+      "sourceHomepage": "https://hon-hikidashi.jp/",
+      "category": "culture"
+    },
+    {
+      "title": "スペースX、アメリカ宇宙軍の機密ミッション「USSF-317」を実施 11月で3回目の打ち上げ",
+      "url": "https://sorae.info/ssn/20261121-ussf-317.html",
+      "date": "2026-11-21T09:28:25.000Z",
+      "summary": "SpaceX（スペースX）は日本時間2026年11月21日、アメリカ宇宙軍の機密ミッション「USSF-317」を実施し、ヴァンデンバーグ宇宙軍基地から「Falcon 9（ファルコン9）」ロケットを打ち上げました。 打ち上…",
+      "source": "sorae（宇宙・天文）",
+      "sourceHomepage": "https://sorae.info/",
+      "category": "documentary"
+    },
+    {
+      "title": "もう白身がボロボロにならない！菜箸1本でゆで卵がつるんとむける",
+      "url": "https://news.cookpad.com/articles/66891",
+      "date": "2026-11-21T09:00:00.000Z",
+      "summary": "サラダやサンドイッチ、お弁当に大活躍のゆで卵。でも、殻をむいたら白身がボロボロ…なんて経験はありませんか？とくにやわらかい半熟卵は、きれいにむくのがひと苦労ですよね。そこで試してほしいのが、菜箸...",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "全体では低く見積もるのに、「この人なら頼める」の読みだけは的中",
+      "url": "https://nazology.kusuguru.co.jp/archives/209727",
+      "date": "2026-11-21T09:00:00.000Z",
+      "summary": "米国のノートルダム大学（University of Notre Dame）などで行われた研究によって、同じ授業を取る大学生31人が互いに「この人に配車アプリ（Uber）を手配してと頼んだら引き受けてくれるか」を見積もると、その相手ごとの読みが、相手の実際の気持ちとよく対応していることが示されました。的中を示す相関は配車アプリの頼みで0.47、自販機で飲み物を買う頼みで0.50でした。 31人が残りの30人ひとりずつについて「この人は手配",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "卵拾いロボット～！産み落とされたニワトリの卵拾いに特化したヒューマノイドが誕生",
+      "url": "https://karapaia.com/archives/639026.html",
+      "date": "2026-11-21T09:00:00.000Z",
+      "summary": "ドラえもんの道具みたいなヒューマノイドが誕生した。地面に産み落とされたニワトリの卵を拾うのに特化した、「卵ひろいロボット～～！」だ。身長約120cmの人型ロボット「ハウル」は、アメリカの鶏舎で床に産み落とされた卵を見つけて拾うという仕事に取り組んでいる…",
+      "source": "カラパイア",
+      "sourceHomepage": "https://karapaia.com/",
+      "category": "documentary"
+    },
+    {
+      "title": "フグの猛毒が「なんか消える」禁断のグルメ体験（傑作選）",
+      "url": "https://dailyportalz.jp/kiji/fugu-poison-disappears",
+      "date": "2026-11-21T09:00:00.000Z",
+      "summary": "猛毒であるフグの卵巣をぬか漬けにして食している地域がある。しかも毒が消える仕組みがはっきりわかっていないために昔ながらの方法を頑なに守っている。",
+      "source": "デイリーポータルZ",
+      "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "代代代&毒島大蛇、過去作リマスター版をサプライズリリース",
+      "url": "https://ototoy.jp/news/132906",
+      "date": "2026-11-21T09:00:00.000Z",
+      "summary": "アイドルグループ・代代代（2023年活動終了）とソロアイドル・毒島大蛇（2022年活動終了）の作品がリマスターされ、2026年11月21日(土)にサプライズでリリースされた",
+      "source": "OTOTOY",
+      "sourceHomepage": "https://ototoy.jp/news/",
+      "category": "music"
+    },
+    {
+      "title": "「さらわれたんじゃ！！」脱獄囚に誘拐された少女…止める母親を振り切った万吉は…『男一匹ガキ大将』【#4】",
+      "url": "https://hon-hikidashi.jp/book-person/223778/",
+      "date": "2026-11-21T08:45:50.000Z",
+      "summary": "集英社より、 「本宮ひろ志漫画大全集」『男一匹ガキ大将』第1巻～第8巻 が11月19日（木）に発売されました。 三度の飯よりケンカが好きな戸川万吉は、東京から療養の為にやって来た少女・岡野友子と仲良くなります。しかし、友子はある日、脱獄囚に誘拐されてしまいます。 今回は、第1話～第3話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygoogle || [",
+      "source": "ほんのひきだし（本・出版）",
+      "sourceHomepage": "https://hon-hikidashi.jp/",
+      "category": "culture"
+    },
+    {
+      "title": "「時間を巻き戻す」ことには数学で決まった限界があると判明",
+      "url": "https://nazology.kusuguru.co.jp/archives/209646",
+      "date": "2026-11-21T08:30:00.000Z",
+      "summary": "エネルギーを受け取った原子は、やがて光を放って落ち着いた状態へ戻ります。 この光の放出はふつう一方通行で、飛び去った光がひとりでに原子へ戻ってくることはありません。 私たちが感じる時間の流れも同じで、いつも過去から未来へ、前にしか進まないように見えます。 ところが量子力学の世界には、時間を実質的に逆向きに流せるという、理論上の仕掛けがあります。 では、その仕掛けを使えば、すでに光を放ち始めた原子を元の状態へ巻き戻せるのでしょうか？ そし",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "「玲子さんッ」異常な凶暴性を持った猿は、女子大生の服を引きちぎって…『モンキーハンティング』【#13】",
+      "url": "https://hon-hikidashi.jp/book-person/221987/",
+      "date": "2026-11-21T08:20:20.000Z",
+      "summary": "集英社より、 『モンキーハンティング』第1巻 が11月18日（水）に発売されました。 凄腕のジビエハンターである父・誠一郎とともに限界集落を訪れた高校生の英輔は、野生動物学を専攻する女子大生・玲子と出会います。キャンプを楽しむはずの親子でしたが、集落には餌を食い尽くして狂気の集団へと変貌した猿の群れが潜んでいました。 今回は、第1話～第3話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoog",
+      "source": "ほんのひきだし（本・出版）",
+      "sourceHomepage": "https://hon-hikidashi.jp/",
+      "category": "culture"
+    },
+    {
+      "title": "ITセキュリティ、AIなどの関連本が50％OFF！翔泳社のKindle本ブラックフライデーセールが12月7日まで開催中",
+      "url": "https://hon-hikidashi.jp/news/225980/",
+      "date": "2026-11-21T08:00:30.000Z",
+      "summary": "翔泳社の対象Kindle本が50％OFFになる 「翔泳社 Kindle本 ブラックフライデーセール」 が、Amazonで12月7日（月）まで開催されています。 対象となっているのは、ITセキュリティ、AI、デザインなどについて学べる実用書・専門書です。メールセキュリティをはじめとするITの基礎から、UIデザイン、AIエージェント、ChatGPTまで、仕事やスキルアップに役立つさまざまなテーマの書籍が50％OFFの対象となります。 ※価格",
+      "source": "ほんのひきだし（本・出版）",
+      "sourceHomepage": "https://hon-hikidashi.jp/",
+      "category": "culture"
+    },
+    {
+      "title": "仲間が減った公園で、残り続けたメスゾウの仲良しグループも分裂",
+      "url": "https://nazology.kusuguru.co.jp/archives/208860",
+      "date": "2026-11-21T08:00:00.000Z",
+      "summary": "アメリカのカリフォルニア大学サンディエゴ校（UCSD）などの研究チームは、スリランカの国立公園を通る野生のアジアゾウを12年間追い、毎年その公園で確認された顔ぶれの変わらないメスどうしまでが、小さな仲良しグループに分かれていったことを見つけました。 研究チームは、耳の形や模様で443頭のメスを1頭ずつ見分け、誰と誰が一緒に動いているかを12年にわたって記録しました。 ふつうに考えれば、いなくなった頭数の分だけ群れが小さくなり、残ったゾウ",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
     },
     {
       "title": "一匹じゃなかった…！車内へ避難しようとした3人の前に現れたのは…『モンキーハンティング』【#12】",
@@ -389,6 +720,15 @@
       "category": "documentary"
     },
     {
+      "title": "CL、久々のソロ曲リリース 〈2026 MAMA AWARDS〉で初披露",
+      "url": "https://ototoy.jp/news/132905",
+      "date": "2026-11-21T03:00:00.000Z",
+      "summary": "CLが2曲入りのニューシングル「ICONIC」を配信リリース",
+      "source": "OTOTOY",
+      "sourceHomepage": "https://ototoy.jp/news/",
+      "category": "music"
+    },
+    {
       "title": "人工衛星を宇宙ゴミから守る「防護タイル」は宇宙飛行士も守れるか 「Space Armor」の衝突試験結果",
       "url": "https://sorae.info/space/20261121-atomic-6-space-armor-spacesuit-test.html",
       "date": "2026-11-21T02:41:16.000Z",
@@ -407,6 +747,15 @@
       "category": "documentary"
     },
     {
+      "title": "実用性はないけどただありがたいデバイスを買った",
+      "url": "https://dailyportalz.jp/kiji/okaytips",
+      "date": "2026-11-21T02:00:00.000Z",
+      "summary": "液晶がついていて、お守りのような雰囲気で、占いもできるデバイスを買った。分からないが、ありがたみがある。",
+      "source": "デイリーポータルZ",
+      "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
       "title": "大根を受話器みたいに肩で挟むとかっこいい",
       "url": "https://dailyportalz.jp/kiji/juwaki-kata-hasamu",
       "date": "2026-11-21T02:00:00.000Z",
@@ -416,13 +765,13 @@
       "category": "documentary"
     },
     {
-      "title": "実用性はないけどただありがたいデバイスを買った",
-      "url": "https://dailyportalz.jp/kiji/okaytips",
+      "title": "〈MUSIC FAIR〉11/21は近藤真彦、MAX、モナキ",
+      "url": "https://ototoy.jp/news/132904",
       "date": "2026-11-21T02:00:00.000Z",
-      "summary": "液晶がついていて、お守りのような雰囲気で、占いもできるデバイスを買った。分からないが、ありがたみがある。",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
+      "summary": "11月21日放送の〈MUSIC FAIR〉は近藤真彦、MAX、モナキが出演する",
+      "source": "OTOTOY",
+      "sourceHomepage": "https://ototoy.jp/news/",
+      "category": "music"
     },
     {
       "title": "ヘビかと思われた化石、石の中を透かすと角を持つ新種の爬虫類",
@@ -461,15 +810,6 @@
       "category": "music"
     },
     {
-      "title": "ウインナーが夕食にも大活躍！ご飯消えるメインおかずレシピ集めました",
-      "url": "https://news.cookpad.com/articles/66483",
-      "date": "2026-11-20T23:00:00.000Z",
-      "summary": "朝食やお弁当のイメージがある「ウインナー」。今夜はそんなウインナーを主役にしたメインおかずを作ってみませんか!?疲れ切った日でも手間暇かけず、大満足の夕飯が作れるんです。スクランブルエッグとオイ...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
       "title": "感情を揺らす恋，そして梵そよぎが演じるアンドロイドとの出会い。「Re:cord NOAH 忘却のフラクタル」の魅力を聞く［インタビュー］",
       "url": "https://www.4gamer.net/games/925/G092573/20261110035/",
       "date": "2026-11-20T23:00:00.000Z",
@@ -486,6 +826,15 @@
       "source": "カラパイア",
       "sourceHomepage": "https://karapaia.com/",
       "category": "documentary"
+    },
+    {
+      "title": "ウインナーが夕食にも大活躍！ご飯消えるメインおかずレシピ集めました",
+      "url": "https://news.cookpad.com/articles/66483",
+      "date": "2026-11-20T23:00:00.000Z",
+      "summary": "朝食やお弁当のイメージがある「ウインナー」。今夜はそんなウインナーを主役にしたメインおかずを作ってみませんか!?疲れ切った日でも手間暇かけず、大満足の夕飯が作れるんです。スクランブルエッグとオイ...",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
     },
     {
       "title": "BE:FIRST『紅白歌合戦』5年連続出場 海外活動を本格化させても揺るがない国内での存在感",
@@ -839,15 +1188,6 @@
       "category": "music"
     },
     {
-      "title": "レンチンで完成！冷えた体が芯から温まる楽ウマ生姜スープ",
-      "url": "https://news.cookpad.com/articles/66481",
-      "date": "2026-11-20T09:00:00.000Z",
-      "summary": "今日は、1人分があっという間にレンジで作れる生姜スープをご紹介します。忙しい日や、少し具合が悪い日でも無理せず作れて、生姜で体も温まるスープです。わかめや生姜、鶏ガラスープの素などを入れてレンジ...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
       "title": "The Street Slidersが全国の〈Boys〉を鼓舞した。86年の名盤『天使たち』に聴くバンドの急成長と黄金期の開幕【名盤アニバーサリー】第81回 - 連載",
       "url": "https://mikiki.tokyo.jp/articles/-/46698",
       "date": "2026-11-20T09:00:00.000Z",
@@ -864,6 +1204,15 @@
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
       "category": "documentary"
+    },
+    {
+      "title": "レンチンで完成！冷えた体が芯から温まる楽ウマ生姜スープ",
+      "url": "https://news.cookpad.com/articles/66481",
+      "date": "2026-11-20T09:00:00.000Z",
+      "summary": "今日は、1人分があっという間にレンジで作れる生姜スープをご紹介します。忙しい日や、少し具合が悪い日でも無理せず作れて、生姜で体も温まるスープです。わかめや生姜、鶏ガラスープの素などを入れてレンジ...",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
     },
     {
       "title": "全身黄色の「バナナマン」が自転車に乗って町に笑顔を届ける（アメリカ）",
@@ -1226,19 +1575,19 @@
       "category": "culture"
     },
     {
-      "title": "故郷の廃線跡がいつの間にか日本一美しい廃線跡となっていた",
-      "url": "https://dailyportalz.jp/kiji/kurayoshisen",
+      "title": "CDラジカセのスピーカーカバーを作る",
+      "url": "https://dailyportalz.jp/kiji/cd-radicase-speaker-cover",
       "date": "2026-11-20T02:00:00.000Z",
-      "summary": "子供の頃、家の近くを走っていた鉄道の路線が、いつの間にか「日本一“美しい”廃線跡」として有名になっていた。",
+      "summary": "スマホがあればどんな曲でも聴けるようになった。でも、ときどきCDで聴きたくなる日がある。気分だけでも味わうべく、CDラジカセのスピーカーカバーを作ることにした。",
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
       "category": "documentary"
     },
     {
-      "title": "CDラジカセのスピーカーカバーを作る",
-      "url": "https://dailyportalz.jp/kiji/cd-radicase-speaker-cover",
+      "title": "故郷の廃線跡がいつの間にか日本一美しい廃線跡となっていた",
+      "url": "https://dailyportalz.jp/kiji/kurayoshisen",
       "date": "2026-11-20T02:00:00.000Z",
-      "summary": "スマホがあればどんな曲でも聴けるようになった。でも、ときどきCDで聴きたくなる日がある。気分だけでも味わうべく、CDラジカセのスピーカーカバーを作ることにした。",
+      "summary": "子供の頃、家の近くを走っていた鉄道の路線が、いつの間にか「日本一“美しい”廃線跡」として有名になっていた。",
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
       "category": "documentary"
@@ -5229,357 +5578,6 @@
       "source": "ほんのひきだし（本・出版）",
       "sourceHomepage": "https://hon-hikidashi.jp/",
       "category": "culture"
-    },
-    {
-      "title": "生活に必要なあれこれ、どこで調達する？ご近所さんの案内で買い物に行くことに『新米錬金術師の店舗経営』【#10】",
-      "url": "https://hon-hikidashi.jp/book-person/218640/",
-      "date": "2026-11-15T05:30:18.000Z",
-      "summary": "キルタイムコミュニケーションの「ヴァルキリーコミックス」より、 『新米錬金術師の店舗経営』第9巻 が好評発売中です。 王立錬金術師養成学校を優秀な成績で卒業したサラサは、師匠から田舎にある一軒のお店をプレゼントされます。しかし、辺境の村にあるその建物は、想像以上のオンボロでした。 今回は、第1話～第4話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygo",
-      "source": "ほんのひきだし（本・出版）",
-      "sourceHomepage": "https://hon-hikidashi.jp/",
-      "category": "culture"
-    },
-    {
-      "title": "この家には、家具もコンロも何もない…唯一あったのは、私の大好きな「アレ」だった！『新米錬金術師の店舗経営』【#9】",
-      "url": "https://hon-hikidashi.jp/book-person/218637/",
-      "date": "2026-11-15T05:00:42.000Z",
-      "summary": "キルタイムコミュニケーションの「ヴァルキリーコミックス」より、 『新米錬金術師の店舗経営』第9巻 が好評発売中です。 王立錬金術師養成学校を優秀な成績で卒業したサラサは、師匠から田舎にある一軒のお店をプレゼントされます。しかし、辺境の村にあるその建物は、想像以上のオンボロでした。 今回は、第1話～第4話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygo",
-      "source": "ほんのひきだし（本・出版）",
-      "sourceHomepage": "https://hon-hikidashi.jp/",
-      "category": "culture"
-    },
-    {
-      "title": "650人絶賛！材料2つで15分以内に完成、簡単豆腐パン",
-      "url": "https://news.cookpad.com/articles/66539",
-      "date": "2026-11-15T05:00:00.000Z",
-      "summary": "パン作りは発酵時間を確保するのが難しい、計量が手間、という声を聞きます。今日は、そんなパン作りのイメージが覆るレシピをご紹介します。1.オーブンを200℃に温め、水切り不要の豆腐とホットケーキミ...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "「何してるんだい？」薬草を摘む私に声をかけてきたのは、近所に住む女性だった『新米錬金術師の店舗経営』【#8】",
-      "url": "https://hon-hikidashi.jp/book-person/218631/",
-      "date": "2026-11-15T04:00:05.000Z",
-      "summary": "キルタイムコミュニケーションの「ヴァルキリーコミックス」より、 『新米錬金術師の店舗経営』第9巻 が好評発売中です。 王立錬金術師養成学校を優秀な成績で卒業したサラサは、師匠から田舎にある一軒のお店をプレゼントされます。しかし、辺境の村にあるその建物は、想像以上のオンボロでした。 今回は、第1話～第4話の試し読みを配信します。作品が気になった方はぜひ、店頭でお買い求めください。 (adsbygoogle = window.adsbygo",
-      "source": "ほんのひきだし（本・出版）",
-      "sourceHomepage": "https://hon-hikidashi.jp/",
-      "category": "culture"
-    },
-    {
-      "title": "大根の下茹でが劇的に早く！短時間でも味しみしみにする技",
-      "url": "https://news.cookpad.com/articles/66469",
-      "date": "2026-11-15T04:00:00.000Z",
-      "summary": "大根の煮物を作るときに必要なのが下茹で。今日は、そんな下茹でを時短にする方法をご紹介します。早速、今夜から使えるワザですよ。切った大根を容器に入れて水を入れて、米を加えてレンジで加熱します。これ...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "マヤ文明の鮮やかな赤の原料が湖や川の水を毒に変えていた",
-      "url": "https://nazology.kusuguru.co.jp/archives/206912",
-      "date": "2026-11-15T04:00:00.000Z",
-      "summary": "古代マヤの人々は、身の回りのありとあらゆるものを赤く塗りました。 彫刻や記念碑、壁や広場、土器、さらには葬儀で弔われる遺体まで、赤く染められた遺物が数多く見つかっています。 マヤの人々にとって、赤は太陽や血、そして命を表す色だったのです。 その赤をつくる顔料の1つが、辰砂(しんしゃ)という鮮やかな赤い鉱物でした。 辰砂は水銀と硫黄が結びついた鉱物で、朱色の顔料になります。 鉄の鉱物で色がつく無害な赤土(レッドオーカー)も使われましたが、",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "宝物あげるよ！カラスが大好きなジャーマンシェパードに小石をプレゼント",
-      "url": "https://karapaia.com/archives/637907.html",
-      "date": "2026-11-15T03:00:00.000Z",
-      "summary": "義理堅いカラスが、助けてもらった人間に、自分にとっての宝物をプレゼントする話はこれまでもお伝えしてきたが、その深い愛情は犬にも向けられるようだ。ある家でペットとして飼育されているワタリガラスが、大親友である体の大きなジャーマン・シェパードに、小石のようなものを拾って…",
-      "source": "カラパイア",
-      "sourceHomepage": "https://karapaia.com/",
-      "category": "documentary"
-    },
-    {
-      "title": "〈人生、歌がある〉11/21は「新浜レオン名場面集」",
-      "url": "https://ototoy.jp/news/132807",
-      "date": "2026-11-15T03:00:00.000Z",
-      "summary": "BS朝日〈人生、歌がある〉11月21日はゲストに新浜レオンを迎え、「もう一度みたい この1曲！」と「新浜レオン名場面集」を放送する",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
-    },
-    {
-      "title": "箱根と京都をめぐる、贅沢なスイートの旅。「HOTEL THE MITSUI」で堪能する美食とSPA",
-      "url": "https://intojapanwaraku.com/travel/325043/",
-      "date": "2026-11-15T02:00:39.000Z",
-      "summary": "箱根と京都、スイートで過ごす旅 「THE MITSUI Grand Tour ― 箱根と京都、HOTEL THE MITSUIをめぐる旅」は、両ホテルに各1泊、計2泊3日で滞在するプランです。箱根から京都へ、京都から箱根 […]",
-      "source": "和樂web",
-      "sourceHomepage": "https://intojapanwaraku.com/",
-      "category": "culture"
-    },
-    {
-      "title": "おもしろいって言われたい 第8回",
-      "url": "https://dailyportalz.jp/dpq/omoshiroitte-iwaretai-08",
-      "date": "2026-11-15T02:00:00.000Z",
-      "summary": "今回はまんがや映画でしか見たことがないものを作っちゃおうという話です。",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "コウイカの擬態は「一瞬」ではなく段階を踏んで完成すると判明",
-      "url": "https://nazology.kusuguru.co.jp/archives/206854",
-      "date": "2026-11-15T01:30:00.000Z",
-      "summary": "海底の砂や小石の上で、コウイカは体の模様をまわりにそっくり合わせ、姿を消してしまいます。 コウイカはイカやタコの仲間で、皮ふの色を変えられる生き物です。 これまでの実験からは、この変装はとても単純なしくみに見えていました。 目で背景を読み取り、脳がそれに合う模様を送り出したら、あとは確かめ直さない、というものです。 しかし、それは本当にコウイカがしていることのすべてなのでしょうか？ 色をつくる小さな粒の一つひとつが見えるほど近づいて肌を",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "【速報】スペースXの「スターシップ」が発射台に初帰還！ 第15回飛行試験でキャッチ成功",
-      "url": "https://sorae.info/space/20261115-starship-15.html",
-      "date": "2026-11-15T01:23:13.000Z",
-      "summary": "アメリカのSpaceX（スペースX）社は日本時間2026年11月15日、開発中の再使用型ロケット「Starship（スターシップ）」による第15回飛行試験で、初となるStarship宇宙船の発射台帰還を成功させました。前…",
-      "source": "sorae（宇宙・天文）",
-      "sourceHomepage": "https://sorae.info/",
-      "category": "documentary"
-    },
-    {
-      "title": "姉の判断（2026.11.15 朝エッセイと更新情報）",
-      "url": "https://dailyportalz.jp/dpq/midokoro-20261115",
-      "date": "2026-11-15T01:00:00.000Z",
-      "summary": "この前、初めて弟にプレゼントを買いました",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "2万人以上が絶賛！白菜しか使わないメイン級おかず",
-      "url": "https://news.cookpad.com/articles/66468",
-      "date": "2026-11-15T01:00:00.000Z",
-      "summary": "白菜は鍋物や煮物の脇役になりがちですが、たっぷり食べられるメイン級の1品にもなります。今回は、そんな白菜の魅力を引き出す大人気のサラダをご紹介します。※記事のメイン写真はこちらのレシピを参考に調...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "〈新・BS日本のうた〉11/15は「五木ひろし55周年スペシャル」ほか",
-      "url": "https://ototoy.jp/news/132810",
-      "date": "2026-11-15T01:00:00.000Z",
-      "summary": "11月15日(日)の〈新・BS日本のうた〉は「五木ひろし55周年スペシャル」ほかを放送する",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
-    },
-    {
-      "title": "櫻坂46、初のアジアツアー開催地発表",
-      "url": "https://ototoy.jp/news/132808",
-      "date": "2026-11-15T01:00:00.000Z",
-      "summary": "櫻坂46がZOZOマリンスタジアムにて開催した「6th YEAR ANNIVERSARY LIVE」にてアリーナツアー2027の開催と坂道グループ初となるアジアツアーの開催地が発表された",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
-    },
-    {
-      "title": "NHK〈SONGS〉11/19はこうせつ×坂崎 フォークソング特集",
-      "url": "https://ototoy.jp/news/132806",
-      "date": "2026-11-15T00:00:00.000Z",
-      "summary": "11月19日のNHK〈SONGS〉はフォークソング特集",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
-    },
-    {
-      "title": "2億3700万年前の海を泳いだ「鎧をまとった両生類」を発見",
-      "url": "https://nazology.kusuguru.co.jp/archives/208379",
-      "date": "2026-11-15T00:00:00.000Z",
-      "summary": "カエルやサンショウウオのような両生類は、水辺の生き物という印象があります。 ところが、その仲間には海で暮らす種がほとんどいません。 現在知られている両生類は8,000種を超えますが、一生を海で過ごす種は1つも知られていないのです。 塩分に少しでも耐えられる種でさえ、100種のうち2種にも満たない計算です。 一方で、哺乳類や爬虫類、鳥の中には、陸の食べ物や真水に頼らず、海だけで生きる種がいます。 両生類だけが、海へ渡った仲間を持たないよう",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "時間がたっても乾燥しない！マカロニサラダの裏ワザと味変3選",
-      "url": "https://news.cookpad.com/articles/66538",
-      "date": "2026-11-14T23:00:00.000Z",
-      "summary": "「いつも同じ味になる」「作りおきするとパサつく」というマカロニサラダの悩み。今回は、マカロニの乾燥を防ぐコツや、味を変えて楽しめる3つのレシピをご紹介します。ゆでたマカロニにオリーブオイルをから...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "猫が人間に鳴く理由は「おいニンゲン、なんとかしろ」の合図だった",
-      "url": "https://karapaia.com/archives/638185.html",
-      "date": "2026-11-14T23:00:00.000Z",
-      "summary": "猫飼いならば知っていると思うが、猫はニャーニャーと何かを訴えるように鳴くことがある。ブラジルのサンパウロ大学の研究で、猫は自分だけでは解決できない状況に置かれたとき、人間がそばで良く鳴くことが明らかになった。猫の鳴き声は、そばにいる人間に「おいニンゲン…",
-      "source": "カラパイア",
-      "sourceHomepage": "https://karapaia.com/",
-      "category": "documentary"
-    },
-    {
-      "title": "盛り上がる会話には数式で表せる「ゆらぎのリズム」があった",
-      "url": "https://nazology.kusuguru.co.jp/archives/206844",
-      "date": "2026-11-14T22:30:00.000Z",
-      "summary": "会話が弾む相手と、なぜか話が続かない相手がいます。 その差は、ふつう「話が合うかどうか」で説明されます。 2人の言葉や考えが似ているほど会話はうまくいく、という考え方です。 ところが、意見がぴったり合うだけの会話は、かえって退屈になることもあります。 同意と相づちばかりが続くと、話はその場で足踏みしてしまうからです。 では、楽しい会話の中で、2人の話は実際にどう動いているのでしょうか？ 研究チームは、1600件を超える会話の中身を数字に",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "自分を下げずに賢く反撃するエレガントな毒の吐き方 『品格のあるマウントのとり方』【総合3.7】",
-      "url": "https://hon-hikidashi.jp/book-person/222185/",
-      "date": "2026-11-14T22:00:27.000Z",
-      "summary": "『ロンドン紳士と脳科学に学ぶ 品格のあるマウントのとり方』 著者：中野信子 発売日：2026年8月 発行所：日経BP発行／日経BPマーケティング発売 定価：1,540円（税込） ISBN：9784296002214 『品格のあるマウントのとり方』の要点 1．人間の脳には霊長類としての本能が残っており、それが相手より優位に立とうとする「マウンティング」につながっている。マウンティングには、脳の報酬系も関係している。 2．相手を打ち負かすの",
-      "source": "ほんのひきだし（本・出版）",
-      "sourceHomepage": "https://hon-hikidashi.jp/",
-      "category": "culture"
-    },
-    {
-      "title": "U2、ドリー・パートンとのデュエット曲「Torn」の別ヴァージョン（カントリ版、Tボーン・バーネット・ミックス版）公開",
-      "url": "https://amass.jp/193023/",
-      "date": "2026-11-14T22:00:00.000Z",
-      "summary": "U2は最新スタジオ・アルバム収録されているドリー・パートンとのデュエット曲「Torn」の別ヴァージョンをリリース。ケント・ウェルズがプロデュースしたカントリー・ヴァージョンと、Tボーン・バーネットがミックスを手がけた別ヴァージョンが公開 https://amass.jp/193023/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "小澤征爾 超高精細映像から指揮の秘密を探る NHK BS『プレイバック超映像！ 小澤征爾 神業の秘密』11月21日放送",
-      "url": "https://amass.jp/193022/",
-      "date": "2026-11-14T21:45:00.000Z",
-      "summary": "“世界のオザワ”と呼ばれ、絶賛された小澤征爾。その指揮のどこがすごいのか？手の動きや視線まで見える、演奏会の超高精細映像から、神業ともいえる指揮の秘密を探る。NHK BS『プレイバック超映像！ 小澤征爾 神業の秘密』は11月21日放送 https://amass.jp/193022/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "書籍『実録・日本フォーク史 ～フォークル、はっぴいえんどをキーに日本の音楽史を振り返る～』発売",
-      "url": "https://amass.jp/193021/",
-      "date": "2026-11-14T21:37:00.000Z",
-      "summary": "書籍『実録・日本フォーク史 ～フォークル、はっぴいえんどをキーに日本の音楽史を振り返る～』が12月発売。フォーク・クルセダーズの登場からニューミュージック誕生までを、現場を知る音楽ライター・編集者の著者が自身の体験と当時の関係者からの資料をもとに検証 https://amass.jp/193021/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "50年代～80年代の黄金期を軸にブルース・ギタリスト作品840枚解説 ディスクガイド『ブルース・ギター AtoZ』発売",
-      "url": "https://amass.jp/193020/",
-      "date": "2026-11-14T21:29:00.000Z",
-      "summary": "50年代から80年代までを中心にブルース・ギタリストのリーダー作のみ840枚を解説したディスクガイド『ブルース・ギター AtoZ』が‎DU BOOKSから12月15日発売。甲本ヒロトをはじめ、ブルースを愛するミュージシャンによるインタビューも収録 https://amass.jp/193020/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "『GHOST IN THE SHELL / 攻殻機動隊』劇中歌など披露 民謡歌手ユニット「西田社中」出演 BSテレ東『おんがく交差点』11月21日放送",
-      "url": "https://amass.jp/193019/",
-      "date": "2026-11-14T21:22:00.000Z",
-      "summary": "押井守監督作『GHOST IN THE SHELL / 攻殻機動隊』『イノセンス』の劇中歌を担当した、民謡歌手ユニット「西田社中」がBSテレ東『おんがく交差点』に登場。「謡I-Making of Cyborg」などを披露。11月21日放送。予告映像あり https://amass.jp/193019/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "ブルース・スプリングスティーン、映画『ジョーズ』のせいで海辺の習慣（裸で夜の海水浴）が台無しにされたと冗談交じりに嘆く",
-      "url": "https://amass.jp/193018/",
-      "date": "2026-11-14T21:02:00.000Z",
-      "summary": "ブルース・スプリングスティーンは映画『ジョーズ』のせいで、自分も楽しんでいた海辺の習慣が台無しにされたと冗談交じりに嘆く。「当時最高の楽しみのひとつといえば、夜の海水浴だった。できれば裸でね、セックスしたい相手とね。スピルバーグがそれを台無しにした」 https://amass.jp/193018/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "神はサイコロを振らない、全国23カ所のライブハウスをまわるツアー『View From The Soyuz』開催",
-      "url": "https://realsound.jp/2026/11/post-2584621.html",
-      "date": "2026-11-14T21:00:44.000Z",
-      "summary": "神はサイコロを振らないが、全国ツアー『Live House Tour 2027 “View From The Soyuz”』を2027年2月より開催する。 本ツアーは、現在開催中のZeppツアーのツアータイトルとテー",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "【オリジナル動画】iVy「BUNMEI」ー Real Sound Live Vol.17",
-      "url": "https://realsound.jp/2026/11/post-2584505.html",
-      "date": "2026-11-14T21:00:31.000Z",
-      "summary": "「Real Sound Live」は、自身のオリジナル曲と洋楽／邦楽の名曲をアーティストがカバーする演奏企画。第17回目のゲストは、fukiとpupuによるオルタナティブ・ポップ・ユニット iVy。今回はオリジナル曲「",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "PLAVEが起こした2026年の革命 初アメリカ公演、そして世界へ――誰も見たことのないバーチャルアイドルとしての未来",
-      "url": "https://realsound.jp/2026/11/post-2584545.html",
-      "date": "2026-11-14T20:00:52.000Z",
-      "summary": "韓国発のK-POPバーチャルアイドル、PLAVEの快進撃が止まらない。 2023年3月に韓国でデビューしたK-POPバーチャルアイドルPLAVEは、今年10月にリリースされた最新ミニアルバム『HYPERDRIVE』で",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "EXILE NAOTO、ソロツアー『HONEST PARK』日程発表 日本武道館＆グランキューブ大阪で各会場2デイズ開催",
-      "url": "https://realsound.jp/2026/11/post-2584760.html",
-      "date": "2026-11-14T20:00:50.000Z",
-      "summary": "EXILE NAOTOが2027年に開催するソロツアー『NAOTO PRESENTS HONEST PARK 2027 “DANCE DANCE BOUNCE”』の詳細を発表した。 自身3度目のソロツアーとなる今回は",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "EXILE、19年ぶり全国ホールツアー『E・M・O・I』開催 2027年2月より全国8都市11公演まわる",
-      "url": "https://realsound.jp/2026/11/post-2584726.html",
-      "date": "2026-11-14T20:00:41.000Z",
-      "summary": "EXILEが、2027年2月より全国ホールツアー『EXILE PREMIUM HALL TOUR 2027 “E・M・O・I”』を開催する。 本情報は、11月14日に埼玉 ベルーナドームで行われた『“EXILE 25",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "高岩遼、ニューアルバム『TORCH SONG』配信リリース 収録曲「FOR ONCE IN MY LIFE」先行配信も",
-      "url": "https://realsound.jp/2026/11/post-2584667.html",
-      "date": "2026-11-14T15:35:42.000Z",
-      "summary": "高岩遼が、ニューアルバム『TORCH SONG』を12月16日に配信リリース。また、12月9日には先行シングル「FOR ONCE IN MY LIFE」をリリースする。 オリジナルアルバムとしては『TERROR』以来",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "FANTASTICS 八木勇征、1st EP『Puzzle』新アー写＆ジャケ写公開 収録曲や特典グッズのビジュアルも",
-      "url": "https://realsound.jp/2026/11/post-2584653.html",
-      "date": "2026-11-14T15:20:26.000Z",
-      "summary": "FANTASTICSの八木勇征が、12月16日にリリースする1st EP『Puzzle』のアーティスト写真やジャケット写真、付属の特典グッズ情報を公開した。 本作の初回限定盤Bには、日常使いにも適したデザインの『Pu",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "ときのそら、新曲「Brand new day」がアニメ『異世界転生騒動記』EDテーマに起用 楽曲使用のPVも",
-      "url": "https://realsound.jp/2026/11/post-2584646.html",
-      "date": "2026-11-14T15:00:09.000Z",
-      "summary": "ときのそらの新曲「Brand new day」が、2027年1月6日よりスタートするTVアニメ『異世界転生騒動記』のエンディングテーマに起用される。 本アニメは、高見梁川によるライトノベルが原作。貴族の青年 バルド・",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "シンガーソングライター 中島寂、2ndワンマンライブ『touch-ed』開催 オフィシャル先行受付中",
-      "url": "https://realsound.jp/2026/11/post-2584639.html",
-      "date": "2026-11-14T13:51:47.000Z",
-      "summary": "中島寂が、2ndワンマンライブ『中島寂 2nd ONE-MAN Live “touch-ed”』を2027年4月2日に東京 荻窪 LIVE HOUSE Bloomにて開催する。 中島寂は、2025年に音楽活動をスター",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "アカシック、コレクションアルバム『DOPA』配信リリース 「地獄に手を振って」は初のデジタル配信に",
-      "url": "https://realsound.jp/2026/11/post-2584628.html",
-      "date": "2026-11-14T13:37:31.000Z",
-      "summary": "アカシックが、コレクションアルバム『DOPA』を11月18日に配信限定でリリースする。 本作には、「8ミリフィルム」、「you&i」、「ピンク」、「私」、「グロテスク」などの全23曲を収録。また、2018年に",
-      "source": "リアルサウンド",
-      "sourceHomepage": "https://realsound.jp/",
-      "category": "music"
-    },
-    {
-      "title": "Hammer Head Shark、渋谷クラブクアトロ単独公演から「愛着」ライブ映像を公開",
-      "url": "https://ototoy.jp/news/132805",
-      "date": "2026-11-14T13:30:00.000Z",
-      "summary": "Hammer Head Sharkが、9月に開催された渋谷クラブクアトロ単独公演から「愛着」のライブ映像を公開した",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
     }
   ]
 }
