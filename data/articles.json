@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:00:35.134Z",
+  "generatedAt": "2026-12-18T22:11:24.220Z",
   "articleCount": 600,
   "feedStatus": [
     {
@@ -8,7 +8,7 @@
       "ok": false,
       "usedUrl": null,
       "errors": [
-        "https://sorae.info/feed → HTTP 415"
+        "https://sorae.info/feed → not an RSS/Atom document"
       ]
     },
     {
@@ -21,10 +21,10 @@
       ]
     },
     {
-      "name": "NHKニュース（社会）",
+      "name": "NHKニュース（科学・文化）",
       "category": "news",
       "ok": true,
-      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat1.xml",
+      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat3.xml",
       "errors": []
     },
     {
@@ -35,17 +35,17 @@
       "errors": []
     },
     {
-      "name": "つくおき",
-      "category": "cooking",
-      "ok": true,
-      "usedUrl": "https://cookien.com/feed/",
-      "errors": []
-    },
-    {
       "name": "NHKニュース（主要）",
       "category": "news",
       "ok": true,
       "usedUrl": "https://www3.nhk.or.jp/rss/news/cat0.xml",
+      "errors": []
+    },
+    {
+      "name": "NHKニュース（社会）",
+      "category": "news",
+      "ok": true,
+      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat1.xml",
       "errors": []
     },
     {
@@ -56,17 +56,17 @@
       "errors": []
     },
     {
-      "name": "NHKニュース（科学・文化）",
-      "category": "news",
-      "ok": true,
-      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat3.xml",
-      "errors": []
-    },
-    {
       "name": "樋口直哉（TravelingFoodLab.）",
       "category": "cooking",
       "ok": true,
       "usedUrl": "https://note.com/travelingfoodlab/rss",
+      "errors": []
+    },
+    {
+      "name": "つくおき",
+      "category": "cooking",
+      "ok": true,
+      "usedUrl": "https://cookien.com/feed/",
       "errors": []
     },
     {
@@ -91,13 +91,6 @@
       "errors": []
     },
     {
-      "name": "amass",
-      "category": "music",
-      "ok": true,
-      "usedUrl": "https://amass.jp/rss/new",
-      "errors": []
-    },
-    {
       "name": "インサイド（乙女ゲーム関連）",
       "category": "otome",
       "ok": true,
@@ -105,10 +98,10 @@
       "errors": []
     },
     {
-      "name": "リアルサウンド",
+      "name": "amass",
       "category": "music",
       "ok": true,
-      "usedUrl": "https://realsound.jp/atom.xml",
+      "usedUrl": "https://amass.jp/rss/new",
       "errors": []
     },
     {
@@ -119,10 +112,10 @@
       "errors": []
     },
     {
-      "name": "CINRA",
-      "category": "culture",
+      "name": "リアルサウンド",
+      "category": "music",
       "ok": true,
-      "usedUrl": "https://www.cinra.net/feed",
+      "usedUrl": "https://realsound.jp/atom.xml",
       "errors": []
     },
     {
@@ -133,10 +126,10 @@
       "errors": []
     },
     {
-      "name": "カラパイア",
-      "category": "documentary",
+      "name": "CINRA",
+      "category": "culture",
       "ok": true,
-      "usedUrl": "https://karapaia.com/index.rdf",
+      "usedUrl": "https://www.cinra.net/feed",
       "errors": []
     },
     {
@@ -147,17 +140,24 @@
       "errors": []
     },
     {
-      "name": "和樂web",
-      "category": "culture",
-      "ok": true,
-      "usedUrl": "https://intojapanwaraku.com/feed",
-      "errors": []
-    },
-    {
       "name": "ほんのひきだし（本・出版）",
       "category": "culture",
       "ok": true,
       "usedUrl": "https://hon-hikidashi.jp/feed/",
+      "errors": []
+    },
+    {
+      "name": "カラパイア",
+      "category": "documentary",
+      "ok": true,
+      "usedUrl": "https://karapaia.com/index.rdf",
+      "errors": []
+    },
+    {
+      "name": "和樂web",
+      "category": "culture",
+      "ok": true,
+      "usedUrl": "https://intojapanwaraku.com/feed",
       "errors": []
     },
     {
@@ -183,6 +183,51 @@
     }
   ],
   "articles": [
+    {
+      "title": "ザ・ヘイロー・エフェクト 新曲「The Strangers We Are」のリリックビデオ公開",
+      "url": "https://amass.jp/193651/",
+      "date": "2026-12-19T01:03:00.000Z",
+      "summary": "ザ・ヘイロー・エフェクト（The Halo Effect）は新曲「The Strangers We Are」をリリース。リリックビデオが公開されています。この曲は2027年2月発売の新スタジオ・アルバム『The Sum Of Us』に収録 https://amass.jp/193651/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "セックス・ピストルズ、スティーヴ・ジョーンズの主治医からの助言により、フランク・カーターとのラストツアーの残り2公演を中止すると発表",
+      "url": "https://amass.jp/193650/",
+      "date": "2026-12-19T00:55:00.000Z",
+      "summary": "セックス・ピストルズはスティーヴ・ジョーンズの主治医からの助言により、フランク・カーターとのラストツアーの残り2公演を中止すると発表。ジョーンズは先日、病院に緊急搬送された。この2公演は一旦予定通り開催すると発表されたが、医師からまだ安静が必要と助言 https://amass.jp/193650/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "堂本光一、山田涼介、中島健人、向井康二……ガチすぎる趣味にかける情熱 “好き”の気持ちを育む大切さ",
+      "url": "https://realsound.jp/2026/12/post-2620113.html",
+      "date": "2026-12-18T22:00:44.000Z",
+      "summary": "堂本光一、山田涼介、中島健人、向井康二らのガチすぎる趣味にかける情熱を紹介する。",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "BE:FIRST、個性光った2026年のソロ活動を振り返る 音楽制作、ダンス、俳優業.....多彩なフィールドでの活躍",
+      "url": "https://realsound.jp/2026/12/post-2619468.html",
+      "date": "2026-12-18T22:00:31.000Z",
+      "summary": "楽曲リリースやライブ、海外展開など、グループとして大きな活躍を見せた2026年のBE:FIRST。その一方で、メンバーそれぞれが個人でも多彩な活動を展開していた。本稿では、各々の得意分野や個性を活かした今年1年の個人活動を振り返る。",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "ハトのバク宙は「壊れた遺伝子」が引き起こしている可能性",
+      "url": "https://nazology.kusuguru.co.jp/archives/218263",
+      "date": "2026-12-18T22:00:00.000Z",
+      "summary": "ハトの中には、くるりと後ろ向きに宙返りをする品種がいます。 進化論で知られるダーウィンも、この行動を「これまでに記録された中で最も驚くべき、遺伝する習性の1つ」と書き残しました。 宙返りは人が教えこんだ芸ではなく、生まれつき親から子へ受け継がれていく性質です。 それなのに、体の中の何がハトをひっくり返らせているのかは、長いあいだ分かっていませんでした。 ハトがわざわざ宙返りをするのは得意技だからなのでしょうか、それとも体のどこかで何かが",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
     {
       "title": "元ブラック・サバスのトニー・マーティン、クリスマス・シングル「Who Put The Devil In Santa」公開",
       "url": "https://amass.jp/193649/",
@@ -448,19 +493,10 @@
       "title": "味つけはキムチにおまかせ。ひき肉とキムチで作る「キムチそぼろ丼」",
       "url": "https://news.cookpad.com/articles/67607",
       "date": "2026-12-18T09:00:00.000Z",
-      "summary": "豚肉とキムチが大好きな食べ盛りの息子さんのために、作者のmojさんが考えたのが「キムチそぼろ丼」です。冷蔵庫に豚ひき肉しかなかった日に生まれたそうです。キムチの味がしっかりあるので、調味料はいり...",
+      "summary": "調味料はいりません。豚ひき肉とキムチがあれば、味つけはキムチにおまかせでOK。炒めて混ぜるだけで、ごはんがすすむ「キムチそぼろ丼」ができあがります。食べ盛りの息子さんのために考案したmojさんさ...",
       "source": "クックパッドニュース",
       "sourceHomepage": "https://news.cookpad.com/",
       "category": "cooking"
-    },
-    {
-      "title": "思春期ならポっと頬を赤らめる。二股に割れた木に巨大下着を履かせるアート",
-      "url": "https://karapaia.com/archives/643761.html",
-      "date": "2026-12-18T09:00:00.000Z",
-      "summary": "そんな思春期少年の戸惑いと恥じらいを両手を開いて受け止めるZ世代のパルモなわけだが、ベルギーやフランスの森で、二股に分かれた木に下着を履かせるという野外アート作品が展示されたことがある。セクシーポーズの大根やニンジンだけでも中学生にはごちそうだが…",
-      "source": "カラパイア",
-      "sourceHomepage": "https://karapaia.com/",
-      "category": "documentary"
     },
     {
       "title": "ついに芋ようかんをバターソテーにした （傑作選）",
@@ -469,6 +505,15 @@
       "summary": "舟和の工場直売所で「芋ようかんをバターで軽く焼く」というアレンジメニューを教えてもらった。いまこそそれをやってみよう。",
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "思春期ならポっと頬を赤らめる。二股に割れた木に巨大下着を履かせるアート",
+      "url": "https://karapaia.com/archives/643761.html",
+      "date": "2026-12-18T09:00:00.000Z",
+      "summary": "そんな思春期少年の戸惑いと恥じらいを両手を開いて受け止めるZ世代のパルモなわけだが、ベルギーやフランスの森で、二股に分かれた木に下着を履かせるという野外アート作品が展示されたことがある。セクシーポーズの大根やニンジンだけでも中学生にはごちそうだが…",
+      "source": "カラパイア",
+      "sourceHomepage": "https://karapaia.com/",
       "category": "documentary"
     },
     {
@@ -5536,51 +5581,6 @@
       "summary": "韓国で人気のインスタント袋麺「チャパゲティ」。とにかく麺が特徴的なこいつを、日本の油そば風にアレンジして食べてみたら、ただひたすらにうまかったんです。",
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "【4100人絶賛レシピも！】ブロッコリーはこう食べれば飽きずに大満足3選",
-      "url": "https://news.cookpad.com/articles/66914",
-      "date": "2026-12-10T09:00:00.000Z",
-      "summary": "ブロッコリーがいつも同じ味になりがち…そんなときは味変してみてはいかがでしょうか。今回は、和風、ガーリック、中華風の3つのバリエーションを楽しめるレシピをご紹介します。栄養ある野菜を毎日飽きずに...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "フジロック2026特番のタイムテーブル発表 ハイスタ、アジカン、The xx、XG、Fujii Kaze、アンジーヌ、平沢進らのライブを配信で見よう - ニュース",
-      "url": "https://mikiki.tokyo.jp/articles/-/46938",
-      "date": "2026-12-10T09:00:00.000Z",
-      "summary": "フジロック2026特番のタイムテーブル発表 ハイスタ、アジカン、The xx、XG、Fujii Kaze、アンジーヌ、平沢進らのライブを配信で見よう",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "中国が軍事用ヒューマノイドを初公開、数年後の実戦配備を視野に",
-      "url": "https://karapaia.com/archives/642376.html",
-      "date": "2026-12-10T09:00:00.000Z",
-      "summary": "防弾装備を着けた人型ロボットが匍匐前進し、四足歩行ロボットに前進の合図を送る。中国の国有防衛企業が開発した軍事用ヒューマノイドが、航空ショーに合わせて初公開された。まだ試作機の段階にあるものの、開発元は2〜3年後の実戦配備を見込んでいる…",
-      "source": "カラパイア",
-      "sourceHomepage": "https://karapaia.com/",
-      "category": "documentary"
-    },
-    {
-      "title": "吉凶わからず、新作ミディアムポップチューン「トイカ」をリリース",
-      "url": "https://ototoy.jp/news/133241",
-      "date": "2026-12-10T08:45:00.000Z",
-      "summary": "吉凶わからず、 (よしあしわからず)が新曲「トイカ」をリリースした",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
-    },
-    {
-      "title": "蚊をまねた震えで飲んだインスリンを約16倍吸収できた――動物実験で判明",
-      "url": "https://nazology.kusuguru.co.jp/archives/216234",
-      "date": "2026-12-10T08:30:00.000Z",
-      "summary": "中国の浙江大学（Zhejiang University）などで行われた研究によって、蚊が皮膚を刺すときに使うやさしい振動をまねた飲み薬を糖尿病のウサギに与えたところ、針を使わずに飲ませたインスリンで、血糖が皮下注射に迫るほど下がりました。 この飲み薬は腸の内壁にぴたりと貼りつき、体の外から当てた磁石の力で1秒に100回ほど震えます。貼りつけただけで震わせなかったウサギでは、血糖の下がり方はわずかでした。 ごくわずかな震えだけで、いったい",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
       "category": "documentary"
     }
   ]
