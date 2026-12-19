@@ -1,13 +1,24 @@
 {
-  "generatedAt": "2026-12-19T05:27:45.028Z",
+  "generatedAt": "2026-12-19T12:31:19.876Z",
   "articleCount": 600,
   "feedStatus": [
     {
-      "name": "NHKニュース（主要）",
-      "category": "news",
-      "ok": true,
-      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat0.xml",
-      "errors": []
+      "name": "sorae（宇宙・天文）",
+      "category": "documentary",
+      "ok": false,
+      "usedUrl": null,
+      "errors": [
+        "https://sorae.info/feed → HTTP 403"
+      ]
+    },
+    {
+      "name": "OTOTOY",
+      "category": "music",
+      "ok": false,
+      "usedUrl": null,
+      "errors": [
+        "https://ototoy.jp/rss → fetch failed"
+      ]
     },
     {
       "name": "NHKニュース（国際）",
@@ -17,17 +28,10 @@
       "errors": []
     },
     {
-      "name": "NHKニュース（社会）",
+      "name": "NHKニュース（主要）",
       "category": "news",
       "ok": true,
-      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat1.xml",
-      "errors": []
-    },
-    {
-      "name": "NHKニュース（科学・文化）",
-      "category": "news",
-      "ok": true,
-      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat3.xml",
+      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat0.xml",
       "errors": []
     },
     {
@@ -38,10 +42,24 @@
       "errors": []
     },
     {
+      "name": "NHKニュース（科学・文化）",
+      "category": "news",
+      "ok": true,
+      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat3.xml",
+      "errors": []
+    },
+    {
       "name": "クックパッドニュース",
       "category": "cooking",
       "ok": true,
       "usedUrl": "https://news.cookpad.com/feeds/news.rss",
+      "errors": []
+    },
+    {
+      "name": "NHKニュース（社会）",
+      "category": "news",
+      "ok": true,
+      "usedUrl": "https://www3.nhk.or.jp/rss/news/cat1.xml",
       "errors": []
     },
     {
@@ -59,13 +77,6 @@
       "errors": []
     },
     {
-      "name": "メシ通（ホットペッパーグルメ）",
-      "category": "cooking",
-      "ok": true,
-      "usedUrl": "https://www.hotpepper.jp/mesitsu/feed",
-      "errors": []
-    },
-    {
       "name": "4Gamer（乙女ゲーム関連）",
       "category": "otome",
       "ok": true,
@@ -73,10 +84,10 @@
       "errors": []
     },
     {
-      "name": "sorae（宇宙・天文）",
-      "category": "documentary",
+      "name": "メシ通（ホットペッパーグルメ）",
+      "category": "cooking",
       "ok": true,
-      "usedUrl": "https://sorae.info/feed",
+      "usedUrl": "https://www.hotpepper.jp/mesitsu/feed",
       "errors": []
     },
     {
@@ -87,13 +98,6 @@
       "errors": []
     },
     {
-      "name": "リアルサウンド",
-      "category": "music",
-      "ok": true,
-      "usedUrl": "https://realsound.jp/atom.xml",
-      "errors": []
-    },
-    {
       "name": "ナゾロジー",
       "category": "documentary",
       "ok": true,
@@ -101,17 +105,24 @@
       "errors": []
     },
     {
-      "name": "アニメ！アニメ！（乙女ゲーム関連）",
-      "category": "otome",
-      "ok": true,
-      "usedUrl": "https://animeanime.jp/rss20/index.rdf",
-      "errors": []
-    },
-    {
       "name": "amass",
       "category": "music",
       "ok": true,
       "usedUrl": "https://amass.jp/rss/new",
+      "errors": []
+    },
+    {
+      "name": "リアルサウンド",
+      "category": "music",
+      "ok": true,
+      "usedUrl": "https://realsound.jp/atom.xml",
+      "errors": []
+    },
+    {
+      "name": "デイリーポータルZ",
+      "category": "documentary",
+      "ok": true,
+      "usedUrl": "https://dailyportalz.jp/feed/headline",
       "errors": []
     },
     {
@@ -129,10 +140,17 @@
       "errors": []
     },
     {
-      "name": "OTOTOY",
-      "category": "music",
+      "name": "アニメ！アニメ！（乙女ゲーム関連）",
+      "category": "otome",
       "ok": true,
-      "usedUrl": "https://ototoy.jp/rss",
+      "usedUrl": "https://animeanime.jp/rss20/index.rdf",
+      "errors": []
+    },
+    {
+      "name": "TOKION",
+      "category": "culture",
+      "ok": true,
+      "usedUrl": "https://tokion.jp/feed/",
       "errors": []
     },
     {
@@ -143,24 +161,10 @@
       "errors": []
     },
     {
-      "name": "デイリーポータルZ",
-      "category": "documentary",
-      "ok": true,
-      "usedUrl": "https://dailyportalz.jp/feed/headline",
-      "errors": []
-    },
-    {
       "name": "和樂web",
       "category": "culture",
       "ok": true,
       "usedUrl": "https://intojapanwaraku.com/feed",
-      "errors": []
-    },
-    {
-      "name": "TOKION",
-      "category": "culture",
-      "ok": true,
-      "usedUrl": "https://tokion.jp/feed/",
       "errors": []
     },
     {
@@ -180,6 +184,69 @@
   ],
   "articles": [
     {
+      "title": "ロッド・スチュワート＆ロニー・ウッド 2026年5月ロンドン公演から「Ooh La La」のオフィシャル・ライヴ映像公開",
+      "url": "https://amass.jp/193656/",
+      "date": "2026-12-19T21:29:00.000Z",
+      "summary": "ロッド・スチュワートとロニー・ウッドは2026年5月に英ロイヤル・アルバート・ホールで行われたイベントにて一緒にステージに立ち、フェイセズの「Ooh La La」を披露しました。新たにオフィシャル・パフォーマンス映像が公開されています。 https://amass.jp/193656/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "ハノイ・ロックス アンディ・マッコイの自宅アパートで火災発生 マッコイは無事 現地メディア報道",
+      "url": "https://amass.jp/193655/",
+      "date": "2026-12-19T21:18:00.000Z",
+      "summary": "フィンランドの報道によると、ハノイ・ロックスのアンディ・マッコイの自宅アパートで火災が発生。マッコイは消防隊員によって救出され、救急車で病院に搬送されました。報道によると、この火災で煙を吸い込み、軽度の火傷の治療を受けたようですが、命に別条はありません https://amass.jp/193655/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "フェイス・ノー・モア復活 10年ぶりの再結成ライヴ実施",
+      "url": "https://amass.jp/193654/",
+      "date": "2026-12-19T20:40:00.000Z",
+      "summary": "フェイス・ノー・モアが復活。2027年1月から開始予定だった再結成ツアーを早め、10年ぶりとなる再結成ライヴを12月18日に米カリフォルニア州オークランドで行いました。音源あり。ギタリストのトレイ・スプルーアンスが31年ぶりにバンドに復帰 https://amass.jp/193654/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "NHK BS『オアシス ライブ イン マンチェスター 2005』12月26日深夜放送",
+      "url": "https://amass.jp/193653/",
+      "date": "2026-12-19T19:31:00.000Z",
+      "summary": "NHK BS『オアシス ライブ イン マンチェスター 2005』が12月26日深夜放送。オアシスが2005年に地元マンチェスターのサッカー競技場で行ったコンサートの模様をデジタルリマスター（ビデオレストア）による映像で放送 https://amass.jp/193653/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "「We Are The World 奇跡の一夜 10時間の真実」 NHK BS『アナザーストーリーズ』12月26日再放送",
+      "url": "https://amass.jp/193652/",
+      "date": "2026-12-19T19:28:00.000Z",
+      "summary": "NHK BS『アナザーストーリーズ We Are The World 奇跡の一夜 10時間の真実』がアンコール放送決定。12月26日放送。一癖も二癖もあるスーパースターたちが起こした珍騒動と感動秘話とは？奇跡の一夜の知られざる真実。プリンス不在の真相も https://amass.jp/193652/",
+      "source": "amass",
+      "sourceHomepage": "https://amass.jp/",
+      "category": "music"
+    },
+    {
+      "title": "jo0ji、自身初の日本武道館ワンマンライブを来年12月に開催 2ndアルバムリリースも",
+      "url": "https://realsound.jp/2026/12/post-2620727.html",
+      "date": "2026-12-19T19:00:36.000Z",
+      "summary": "jo0jiが、2027年12月11日に初の日本武道館公演『jo0ji ONEMAN LIVE 2027 “＝” equal』を開催する。 本公演は、4月に開催される『live tour 2027 “≒” nearly",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
+      "title": "WANIMA、“一夜入魂”の忘年会ライブ『BAMBOOM NIGHT』 この先を生きるための爆音の祭り",
+      "url": "https://realsound.jp/2026/12/post-2621299.html",
+      "date": "2026-12-19T18:00:29.000Z",
+      "summary": "WANIMAが12月15日、東京ガーデンシアターにて恒例の忘年会ライブ『BAMBOOM NIGHT 2026』を開催。全26曲が披露され、フィジーク大会、じゃんけん大会も勃発した同公演の模様を振り返る。",
+      "source": "リアルサウンド",
+      "sourceHomepage": "https://realsound.jp/",
+      "category": "music"
+    },
+    {
       "title": "なぜアーティストが“選べる”オーディションを作ったのか？ 柳井貢、マネジメント経験から提案する“新しい出会い方”の重要性",
       "url": "https://realsound.jp/2026/12/post-2615295.html",
       "date": "2026-12-19T14:00:55.000Z",
@@ -198,6 +265,15 @@
       "category": "music"
     },
     {
+      "title": "骨角器とは？ ゾウの骨を石のように割った150万年前から縄文のヤスまで",
+      "url": "https://nazology.kusuguru.co.jp/archives/217674",
+      "date": "2026-12-19T12:30:00.000Z",
+      "summary": "縄文時代の貝塚からは、動物の骨を細長く削り、両端をとがらせた棒がよく見つかります。 柄の先にとりつけて、近くの魚を突いてとった「ヤス」という道具です。 貝塚からは、ほかにも骨で作った針や、シカの角を削った釣り針が出てきます。 石を打ち割れば、鋭い刃はすぐにできます。 それなのに人類は、なぜわざわざ骨や角を道具にしたのでしょうか？ そして、骨の道具づくりは、いつから始まったのでしょう？",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
       "title": "布袋寅泰と渡辺美里の初セッションも実現 ミュージシャン48人が大集結した3時間半26曲！『奥野真哉還暦祭』全アクト完全レポ",
       "url": "https://realsound.jp/2026/12/post-2616443.html",
       "date": "2026-12-19T12:00:12.000Z",
@@ -214,6 +290,132 @@
       "source": "リアルサウンド",
       "sourceHomepage": "https://realsound.jp/",
       "category": "music"
+    },
+    {
+      "title": "石槍や石斧は柄で何が変わる？ 腕をのばすしくみと、50万年前の槍先の手がかり",
+      "url": "https://nazology.kusuguru.co.jp/archives/217651",
+      "date": "2026-12-19T11:30:00.000Z",
+      "summary": "包丁、かなづち、斧。 身のまわりの刃物や道具の多くには、手で持つための柄がついています。 石器時代の石槍や石斧も、石の先や刃を、木や角などの柄にとりつけて使われました。 ところが、大昔の柄そのものは、ほとんど見つかりません。 木やひもは、土の中で消えてしまうからです。 柄をつけると、いったい何が変わるのでしょうか？ そして、柄が残っていないのに、なぜ「柄をつけていた」と分かるのでしょう？",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "土星惑星タイタンの生命探しが一歩前進。大気で命の材料をつくる分子を発見",
+      "url": "https://karapaia.com/archives/643894.html",
+      "date": "2026-12-19T11:29:00.000Z",
+      "summary": "氷と岩石で構成されている土星衛星タイタンには、分厚い大気層があり、地球外生命体の発見が期待されている有力候補の1つだ。そして新たにその可能性が高まりつつある。アメリカを中心とする国際チームが、チリのアルマ望遠鏡で、タイタンの大気から届く電波を分析したところ…",
+      "source": "カラパイア",
+      "sourceHomepage": "https://karapaia.com/",
+      "category": "documentary"
+    },
+    {
+      "title": "すっぱくないから野菜がたっぷり食べられる！いかのレモンマリネ",
+      "url": "https://news.cookpad.com/articles/67610",
+      "date": "2026-12-19T11:00:00.000Z",
+      "summary": "クックパッドでは、毎週水曜日にInstagram Liveを配信しています。今回は、『野菜を健康的に食べる。ひと皿のマリネ（料理の本棚）』から「たっぷり野菜といかのレモンマリネ」のレシピをご紹介します。",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "温めないカレーに缶入りチョコも！わが家に合う災害食はひと口ではなく「1食分」食べて選ぼう",
+      "url": "https://news.cookpad.com/articles/67421",
+      "date": "2026-12-19T09:00:00.000Z",
+      "summary": "【ポリCOOKの「袋ひとつで、もっとおいしく」Vol.9】東京・練馬区を拠点に、ポリ袋を使った調理法「ポリCOOK®」を広める料理講座を主宰するポリCOOKさん。日本災害食学会での入賞経験を持ち、自治体や企業での講座実績も多数。洗い物なし、アレルギー対応も簡単、栄養も逃げない——いいことづくめのポリ袋調理の実践法だけでなく、防災の知識まで毎回わかりやすくお届けします。",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "人のタンパク質から「隠れた抗菌成分」をAIが見つけ、50個中49個が黄色ブドウ球菌に効いた",
+      "url": "https://nazology.kusuguru.co.jp/archives/218269",
+      "date": "2026-12-19T09:00:00.000Z",
+      "summary": "中国の河北省科学院で行われた研究によって、人のタンパク質の中に隠れたかけらをAIで探し出し、無作為に選んだ50個を実験室で細菌に加えたところ、49個が黄色ブドウ球菌の育ちを抑えたことが明らかになりました。 有望そうなものを選りすぐったのではなく、くじ引きのように選んだ50個での結果です。細菌を抑える短いかけらは、これまで大半が人以外の生き物から見つかってきましたが、今回の探し場所は私たち自身の体のタンパク質でした。 体をつくる材料のはず",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "塩味のカップラーメンにインスタントみそ汁を入れると美味い（傑作選）",
+      "url": "https://dailyportalz.jp/kiji/make_cupmen_with_misoshiru",
+      "date": "2026-12-19T09:00:00.000Z",
+      "summary": "塩味のカップラーメンにインスタントみそ汁を入れると美味いことを発見したのでお伝えします。",
+      "source": "デイリーポータルZ",
+      "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "子供の涙入りと称した偽の美容液でも、医師推薦などの宣伝で騙されてしまう人間心理",
+      "url": "https://karapaia.com/archives/643869.html",
+      "date": "2026-12-19T09:00:00.000Z",
+      "summary": "中身はただのヒアルロン酸だが、子供の涙入りと称した奇妙な美容液を発表したところ、買いたいという声が続出した。イギリスの映像作家ウーバー・バトラー氏は、美容品の宣伝で消費者から信頼が作られる仕組みを検証するため、架空ブランドで社会実験を行った。医師の推薦…",
+      "source": "カラパイア",
+      "sourceHomepage": "https://karapaia.com/",
+      "category": "documentary"
+    },
+    {
+      "title": "教科書が書き換わるかもしれない「逆さまのソニックブーム」を作り出すことに成功",
+      "url": "https://nazology.kusuguru.co.jp/archives/218069",
+      "date": "2026-12-19T08:30:00.000Z",
+      "summary": "戦闘機が音より速く飛ぶと、地上には「ドーン」という大きな音が届きます。 ソニックブームと呼ばれるこの音は、空気を押し縮める圧力の波がいくつも重なり、1つの大きな波にまとまったものです。 では反対に、空気が引き伸ばされて圧力が下がる波はどうなるのでしょうか。 私たちがふだん見聞きする世界では、こちらの波は重ならずにばらけてしまい、ブームのような大きな波にはなりません。 ところが1940年代に生まれた理論は、ある特別な蒸気の中なら、圧力が下",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "ちらし寿司もリゾットも！災害食専門員が食べて確かめた備蓄しておける「主食」7品",
+      "url": "https://news.cookpad.com/articles/67037",
+      "date": "2026-12-19T08:00:00.000Z",
+      "summary": "【ポリCOOKの「袋ひとつで、もっとおいしく」Vol.8】東京・練馬区を拠点に、ポリ袋を使った調理法「ポリCOOK®」を広める料理講座を主宰するポリCOOKさん。日本災害食学会での入賞経験を持ち、自治体や企業での講座実績も多数。洗い物なし、アレルギー対応も簡単、栄養も逃げない——いいことづくめのポリ袋調理の実践法だけでなく、防災の知識まで毎回わかりやすくお届けします。",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "放射線が物をどう抜け出るか、途中の衝突を追わずに生成AIが再現",
+      "url": "https://nazology.kusuguru.co.jp/archives/217986",
+      "date": "2026-12-19T08:00:00.000Z",
+      "summary": "アメリカのノートルダム大学で行われた研究によって、放射線の粒が物の中でぶつかる道筋を一つも追わない“出口だけを作るAI”を動かしたところ、粒が出てくる向きと走った長さの散らばりが、従来の計算とほぼ重なりました。 従来の計算は、粒がぶつかるたびにさいころを振るようにして次の一歩を決めながら、外へ出るか吸収されるまで追いかけ続けます。ふつうに考えれば、その途中を丸ごと飛ばせば、出口の割合まで狂いそうです。 ところが、AIの描く線は粒の道筋と",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "5次元で、アインシュタインの式に土星のような形の新しい解が見つかった",
+      "url": "https://nazology.kusuguru.co.jp/archives/217673",
+      "date": "2026-12-19T07:30:00.000Z",
+      "summary": "オランダのアムステルダム大学（University of Amsterdam）などで行われた研究によって、空間の方向を1つ増やした5次元の世界を仮定してアインシュタインの式を解くと、玉のブラックホールを輪のブラックホールが囲む、土星のような形の新しい解が見つかりました。 真ん中の玉も、まわりの輪もブラックホールという、いわば「黒い土星」です。 この黒い土星では、玉も輪も2つの向きに同時に回り、そろって「温度ゼロ」にまでなれます。 ふつう",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "薄切り肉でボリューム満点！チーズとろ〜りの「肉巻きキムチーズフライ」",
+      "url": "https://news.cookpad.com/articles/67608",
+      "date": "2026-12-19T07:00:00.000Z",
+      "summary": "豚肉でキムチとチーズを包んで揚げ焼きにした、「肉巻きキムチーズフライ」をご紹介します。手ごろな薄切り肉でもボリュームたっぷり。キムチの味がしっかりついているので、ソースなしでもおいしく食べられま...",
+      "source": "クックパッドニュース",
+      "sourceHomepage": "https://news.cookpad.com/",
+      "category": "cooking"
+    },
+    {
+      "title": "空白になっている万世橋の案内標識",
+      "url": "https://dailyportalz.jp/koresugo/kuuhaku-annai-hyoushiki",
+      "date": "2026-12-19T07:00:00.000Z",
+      "summary": "秋葉原の万世橋交差点に設置されている、国道番号を表記した案内標識の歩道側部分が、空白の状態になっていました。",
+      "source": "デイリーポータルZ",
+      "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "絵のないマンガ「漫字」って？愛知県尾張旭市から全国へ広がる、新しい表現の形",
+      "url": "https://intojapanwaraku.com/culture/327357/",
+      "date": "2026-12-19T06:00:53.000Z",
+      "summary": "絵を一切描かず、漫画の「吹き出し」の形と「文字の配置」だけで物語や笑いを表現するこのユニークな文化活動は、地元の有志による「漫字を広める会」を中心に推進されています。発足から約1年を迎え、地元の公共施設や飲食店での掲示か […]",
+      "source": "和樂web",
+      "sourceHomepage": "https://intojapanwaraku.com/",
+      "category": "culture"
     },
     {
       "title": "皮は香ばしく身はふっくら。鮭のムニエル",
@@ -297,15 +499,6 @@
       "category": "cooking"
     },
     {
-      "title": "世界で最も有名な恐竜の一つの姿は間違っていたと判明",
-      "url": "https://nazology.kusuguru.co.jp/archives/218251",
-      "date": "2026-12-19T02:00:00.000Z",
-      "summary": "ヴェロキラプトルは、世界でいちばん有名な恐竜の一つです。 映画『ジュラシック・パーク』では、うろこの肌をした恐ろしいハンターとして描かれました。 けれど実際は、ふつうの七面鳥くらいの大きさで、羽毛も生えていたと考えられています。 足の指にある鎌のような爪は本物でしたが、狙っていたのは人間ではなく、小さな恐竜や哺乳類だったとみられます。 この恐竜の骨が初めて見つかったのは、1920年代のモンゴルでした。 それから1世紀あまり、見つかった化",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
       "title": "いろんなスーパーの鍋野菜セットを比較する",
       "url": "https://dailyportalz.jp/kiji/comparing-nabe-veggie-packs",
       "date": "2026-12-19T02:00:00.000Z",
@@ -321,6 +514,15 @@
       "summary": "今年は特に、コンビニや自販機で「ペットボトルの白湯があるな」と思うことが多い。飲み比べよう。",
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
+      "title": "世界で最も有名な恐竜の一つの姿は間違っていたと判明",
+      "url": "https://nazology.kusuguru.co.jp/archives/218251",
+      "date": "2026-12-19T02:00:00.000Z",
+      "summary": "ヴェロキラプトルは、世界でいちばん有名な恐竜の一つです。 映画『ジュラシック・パーク』では、うろこの肌をした恐ろしいハンターとして描かれました。 けれど実際は、ふつうの七面鳥くらいの大きさで、羽毛も生えていたと考えられています。 足の指にある鎌のような爪は本物でしたが、狙っていたのは人間ではなく、小さな恐竜や哺乳類だったとみられます。 この恐竜の骨が初めて見つかったのは、1920年代のモンゴルでした。 それから1世紀あまり、見つかった化",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
       "category": "documentary"
     },
     {
@@ -369,21 +571,21 @@
       "category": "cooking"
     },
     {
-      "title": "月の内部はかつて一度「ひっくり返って」いた",
-      "url": "https://nazology.kusuguru.co.jp/archives/218273",
-      "date": "2026-12-18T23:00:00.000Z",
-      "summary": "日本の月着陸機SLIMが、着陸地点の岩を近赤外線のカメラで調べたところ、月のマントルから地殻までに由来する5種類の岩が、1か所に集まっていることが分かりました。 中には、月のマントルの深いところから来たと考えられる岩のかけらも含まれていました。 研究チームは、これらの岩が、月の内部がかつて一度「ひっくり返った」という説を支える証拠になると考えています。 しかし、月の奥深くにあったはずの岩が、なぜ地表近くで見つかったのでしょうか？ 研究の",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
       "title": "犬の性格は犬種より個性。日々の行動から5つのタイプに分けられる",
       "url": "https://karapaia.com/archives/643919.html",
       "date": "2026-12-18T23:00:00.000Z",
       "summary": "人それぞれ性格が違うように、犬もそれぞれだが、犬の場合は犬種を基準としてある程度の性格が判断される場合が多い。ところが実際には、犬の性格は犬種よりも行動に現れるのだという。イギリスとアメリカの研究チームは、約8000匹の犬の犬種や年齢、性別や体重…",
       "source": "カラパイア",
       "sourceHomepage": "https://karapaia.com/",
+      "category": "documentary"
+    },
+    {
+      "title": "月の内部はかつて一度「ひっくり返って」いた",
+      "url": "https://nazology.kusuguru.co.jp/archives/218273",
+      "date": "2026-12-18T23:00:00.000Z",
+      "summary": "日本の月着陸機SLIMが、着陸地点の岩を近赤外線のカメラで調べたところ、月のマントルから地殻までに由来する5種類の岩が、1か所に集まっていることが分かりました。 中には、月のマントルの深いところから来たと考えられる岩のかけらも含まれていました。 研究チームは、これらの岩が、月の内部がかつて一度「ひっくり返った」という説を支える証拠になると考えています。 しかし、月の奥深くにあったはずの岩が、なぜ地表近くで見つかったのでしょうか？ 研究の",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
       "category": "documentary"
     },
     {
@@ -576,6 +778,15 @@
       "category": "music"
     },
     {
+      "title": "こんな朝活を待っていた！東京ステーションホテルと美術館のコラボレーション",
+      "url": "https://bluediary2.jugem.jp/?eid=8284",
+      "date": "2026-12-18T13:29:00.000Z",
+      "summary": "東京ステーションホテルと東京ステーションギャラリーがタイアップし、2027年1月8日（金）に「東京ステーションギャラリー 館内ツアー付き朝食プラン」を開催します。 美術館の開館を待つ間にホテルで優雅な朝食を楽しみ、開館前の美術館を館長の案内で巡る。 ...",
+      "source": "青い日記帳（美術展）",
+      "sourceHomepage": "https://bluediary2.jugem.jp/",
+      "category": "culture"
+    },
+    {
       "title": "ザ・ワイルドハーツ 今後のツアー日程発表 2027年5月に来日公演予定",
       "url": "https://amass.jp/193638/",
       "date": "2026-12-18T12:46:00.000Z",
@@ -666,21 +877,21 @@
       "category": "music"
     },
     {
-      "title": "縄の歴史はどこまでさかのぼる？ 4万年前の6ミリのひもと、ほどけないしくみ",
-      "url": "https://nazology.kusuguru.co.jp/archives/217633",
-      "date": "2026-12-18T11:30:00.000Z",
-      "summary": "縄やひも、綿の糸をほどいていくと、細い繊維の集まりにもどります。 綿の繊維なら1本は数センチほどなのに、ねじりながらつなぐと、何十メートルもの糸になります。 のりで貼ったわけでも、結び目を作ったわけでもありません。 それでも、よくねじった糸を引っぱると、繊維がすべって抜けるより先に、繊維そのものが切れてしまうほどです。 ただねじっただけの繊維が、なぜほどけないのでしょうか？ そして人類は、いつからこのひもを作っていたのでしょう？",
-      "source": "ナゾロジー",
-      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
-      "category": "documentary"
-    },
-    {
       "title": "ヴェロキラプトルと分類されていた化石、実は4種の恐竜が混ざったものだった",
       "url": "https://karapaia.com/archives/643779.html",
       "date": "2026-12-18T11:30:00.000Z",
       "summary": "ジュラシックパークで取り上げられたこともあり、一躍有名となった白亜紀の肉食恐竜ヴェロキラプトルだが、ここにきて大きな展開を見せている。考古学者はこれまで、モンゴルで発見された化石を1つの種として分類していたたが…",
       "source": "カラパイア",
       "sourceHomepage": "https://karapaia.com/",
+      "category": "documentary"
+    },
+    {
+      "title": "縄の歴史はどこまでさかのぼる？ 4万年前の6ミリのひもと、ほどけないしくみ",
+      "url": "https://nazology.kusuguru.co.jp/archives/217633",
+      "date": "2026-12-18T11:30:00.000Z",
+      "summary": "縄やひも、綿の糸をほどいていくと、細い繊維の集まりにもどります。 綿の繊維なら1本は数センチほどなのに、ねじりながらつなぐと、何十メートルもの糸になります。 のりで貼ったわけでも、結び目を作ったわけでもありません。 それでも、よくねじった糸を引っぱると、繊維がすべって抜けるより先に、繊維そのものが切れてしまうほどです。 ただねじっただけの繊維が、なぜほどけないのでしょうか？ そして人類は、いつからこのひもを作っていたのでしょう？",
+      "source": "ナゾロジー",
+      "sourceHomepage": "https://nazology.kusuguru.co.jp/",
       "category": "documentary"
     },
     {
@@ -738,6 +949,15 @@
       "category": "music"
     },
     {
+      "title": "ついに芋ようかんをバターソテーにした （傑作選）",
+      "url": "https://dailyportalz.jp/kiji/sauted_imoyokan_amazing",
+      "date": "2026-12-18T09:00:00.000Z",
+      "summary": "舟和の工場直売所で「芋ようかんをバターで軽く焼く」というアレンジメニューを教えてもらった。いまこそそれをやってみよう。",
+      "source": "デイリーポータルZ",
+      "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
       "title": "味つけはキムチにおまかせ。ひき肉とキムチで作る「キムチそぼろ丼」",
       "url": "https://news.cookpad.com/articles/67607",
       "date": "2026-12-18T09:00:00.000Z",
@@ -753,15 +973,6 @@
       "summary": "そんな思春期少年の戸惑いと恥じらいを両手を開いて受け止めるZ世代のパルモなわけだが、ベルギーやフランスの森で、二股に分かれた木に下着を履かせるという野外アート作品が展示されたことがある。セクシーポーズの大根やニンジンだけでも中学生にはごちそうだが…",
       "source": "カラパイア",
       "sourceHomepage": "https://karapaia.com/",
-      "category": "documentary"
-    },
-    {
-      "title": "ついに芋ようかんをバターソテーにした （傑作選）",
-      "url": "https://dailyportalz.jp/kiji/sauted_imoyokan_amazing",
-      "date": "2026-12-18T09:00:00.000Z",
-      "summary": "舟和の工場直売所で「芋ようかんをバターで軽く焼く」というアレンジメニューを教えてもらった。いまこそそれをやってみよう。",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
       "category": "documentary"
     },
     {
@@ -828,6 +1039,15 @@
       "category": "documentary"
     },
     {
+      "title": "ものづくりの祭典、Ogaki Mini Maker Faire 2026レポート 地球を顕微鏡で見たり、粘菌で迷路を解いたり",
+      "url": "https://dailyportalz.jp/kiji/ommf2026-report",
+      "date": "2026-12-18T07:00:00.000Z",
+      "summary": "12/5~6に岐阜の大垣で開催された、Ogaki Mini Maker Faire 2026のレポートです！",
+      "source": "デイリーポータルZ",
+      "sourceHomepage": "https://dailyportalz.jp/",
+      "category": "documentary"
+    },
+    {
       "title": "家族みんなが満足。鶏むね肉1枚で4人分の甘辛炒め",
       "url": "https://news.cookpad.com/articles/67605",
       "date": "2026-12-18T07:00:00.000Z",
@@ -841,15 +1061,6 @@
       "url": "https://dailyportalz.jp/koresugo/wareta-mado-pizza",
       "date": "2026-12-18T07:00:00.000Z",
       "summary": "何年も前に初めて歩いた町で見つけた風景です。",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "ものづくりの祭典、Ogaki Mini Maker Faire 2026レポート 地球を顕微鏡で見たり、粘菌で迷路を解いたり",
-      "url": "https://dailyportalz.jp/kiji/ommf2026-report",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "12/5~6に岐阜の大垣で開催された、Ogaki Mini Maker Faire 2026のレポートです！",
       "source": "デイリーポータルZ",
       "sourceHomepage": "https://dailyportalz.jp/",
       "category": "documentary"
@@ -3609,15 +3820,6 @@
       "category": "cooking"
     },
     {
-      "title": "ちらし寿司もリゾットも！災害食専門員が食べて確かめた備蓄しておける「主食」7品",
-      "url": "https://news.cookpad.com/articles/67037",
-      "date": "2026-12-14T06:00:00.000Z",
-      "summary": "【ポリCOOKの「袋ひとつで、もっとおいしく」Vol.8】東京・練馬区を拠点に、ポリ袋を使った調理法「ポリCOOK®」を広める料理講座を主宰するポリCOOKさん。日本災害食学会での入賞経験を持ち、自治体や企業での講座実績も多数。洗い物なし、アレルギー対応も簡単、栄養も逃げない——いいことづくめのポリ袋調理の実践法だけでなく、防災の知識まで毎回わかりやすくお届けします。",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
       "title": "スペースX、アメリカ宇宙軍の「USSF-321」を実施 空中の移動目標を追跡する衛星計画の一環か",
       "url": "https://sorae.info/ssn/20261214-ussf-321.html",
       "date": "2026-12-14T05:59:21.000Z",
@@ -5380,204 +5582,6 @@
       "source": "カラパイア",
       "sourceHomepage": "https://karapaia.com/",
       "category": "documentary"
-    },
-    {
-      "title": "火星衛星探査機「MMX」のカメラ「OROCHI」がファーストライト すばるや天王星などを撮影",
-      "url": "https://sorae.info/space/20261211-mmx-orochi.html",
-      "date": "2026-12-11T02:26:47.000Z",
-      "summary": "JAXA（宇宙航空研究開発機構）は2026年12月9日付で、火星衛星探査機「MMX」に搭載されている広角分光カメラ「OROCHI（オロチ）」の初期性能確認が完了し、正常に動作していることを確認したと発表しました。あわせて…",
-      "source": "sorae（宇宙・天文）",
-      "sourceHomepage": "https://sorae.info/",
-      "category": "documentary"
-    },
-    {
-      "title": "言葉を選び余白を残す。読む人と出会う人に委ねる美しさ【伊藤仁美＋菅原敏 対談】中編",
-      "url": "https://intojapanwaraku.com/fashion-kimono/324351/",
-      "date": "2026-12-11T02:00:13.000Z",
-      "summary": "前編はこちらから： 自分の内側に耳を澄ます。着物と詩を纏う時間 受け継いだ形の中に自分らしさを見つける 伊藤 短歌などにはルールがありますよね。着物も古来より受け継がれてきた伝統的な美意識がありますが、その中で季節を表し […]",
-      "source": "和樂web",
-      "sourceHomepage": "https://intojapanwaraku.com/",
-      "category": "culture"
-    },
-    {
-      "title": "日本で見ることができる一番大きな「月の石」を見る",
-      "url": "https://dailyportalz.jp/kiji/nihon-ichi-tsuki-no-ishi",
-      "date": "2026-12-11T02:00:00.000Z",
-      "summary": "月から人類は石を持ち帰った。そんな月の石を見に行こうと思う。国内で常設展示されているものの中では一番大きい月の石だ。",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "ふすまのタペストリーで部屋を増やそう",
-      "url": "https://dailyportalz.jp/kiji/fusuma-tapestry",
-      "date": "2026-12-11T02:00:00.000Z",
-      "summary": "ふすまのタペストリーを飾れば、もう一部屋増えた気分になれるのではないか。気持ちの上だけでも、家を広くしたい！",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "オジー最終公演『Back To The Beginning』からオジーとブラック・サバスによるパフォーマンスをフル収録したライヴ盤全曲公開",
-      "url": "https://amass.jp/193504/",
-      "date": "2026-12-11T01:09:00.000Z",
-      "summary": "オジー・オズボーンとブラック・サバスの最終公演『Back To The Beginning』からオジーとブラック・サバスによるパフォーマンスをフル収録したオフィシャル・ライヴ・アルバムがストリーミング配信開始。YouTubeほかで聴けます。 https://amass.jp/193504/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "【レンチンで完成レシピも】ゆずの季節到来！ほっこり温まる「ゆず茶」を手作りしよう",
-      "url": "https://news.cookpad.com/articles/66912",
-      "date": "2026-12-11T01:00:00.000Z",
-      "summary": "寒さが増すこの時期は、体の芯から温まる「ゆず茶」がおすすめ。旬のゆずがあれば簡単に手作りできます。ゆずを半分にカットして果汁と種を除き、皮を薄くスライス。同量の砂糖を加えて混ぜるだけの簡単レシピ...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "切られたエンブレム（2026.12.11 朝エッセイと更新情報）",
-      "url": "https://dailyportalz.jp/dpq/midokoro-20261211",
-      "date": "2026-12-11T01:00:00.000Z",
-      "summary": "先日は新潟県北部の村上市を訪れました。村上市は鮭の町。",
-      "source": "デイリーポータルZ",
-      "sourceHomepage": "https://dailyportalz.jp/",
-      "category": "documentary"
-    },
-    {
-      "title": "ビリー・ジョエル『Turnstiles』50周年記念エディション 全曲公開",
-      "url": "https://amass.jp/193503/",
-      "date": "2026-12-11T00:59:00.000Z",
-      "summary": "ビリー・ジョエル『Turnstiles（邦題：ニューヨーク物語）』。発売50周年を記念した『Turnstiles – 50th Anniversary Edition』がストリーミング配信開始。全67曲がYouTubeほかで聴けます https://amass.jp/193503/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "ドリーム・シアター、新ライヴ作品『Living The Dream: Live In Santiago』発売 ライヴ映像あり",
-      "url": "https://amass.jp/193502/",
-      "date": "2026-12-11T00:53:00.000Z",
-      "summary": "ドリーム・シアターは新ライヴ作品『Living The Dream: Live In Santiago』を海外で2027年2月26日発売。2026年4月22日チリ公演より。ライヴ映像1曲とトレーラー映像あり https://amass.jp/193502/",
-      "source": "amass",
-      "sourceHomepage": "https://amass.jp/",
-      "category": "music"
-    },
-    {
-      "title": "日欧の水星探査ミッション「ベピ・コロンボ」水星周回軌道上で日本の「みお」の分離に成功",
-      "url": "https://sorae.info/space/20261211-bepicolombo-mmo.html",
-      "date": "2026-12-11T00:47:53.000Z",
-      "summary": "JAXA（宇宙航空研究開発機構）は2026年12月10日付で、ESA（ヨーロッパ宇宙機関）と共同の水星探査ミッション「BepiColombo（ベピ・コロンボ）」において、水星磁気圏探査機「MMO」、愛称「みお」が水星周回…",
-      "source": "sorae（宇宙・天文）",
-      "sourceHomepage": "https://sorae.info/",
-      "category": "documentary"
-    },
-    {
-      "title": "老舗魚屋店主が刺身でさらっと楽しむ「1人海鮮鍋」。ブリとねぎをみそ＆にんにくで煮て、シメのみそ雑炊までたまらない【魚屋三代目】",
-      "url": "https://www.hotpepper.jp/mesitsu/entry/sakanaya-sandaime/2026-01374",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "こんにちは！ 鮮魚魚武の三代目、料理家の魚屋三代目です。 冬の家メシに、手軽な1人鍋。たまには、魚介のうま味が溶け込んだ「1人海鮮鍋」もおすすめですよ。でも、魚介を使うとなると、鍋にするまでの準備が面倒なイメージが……。 そんなときにぴったりなのが、切り身にしたり下ごしらえしたりする手間がいらない、「刺身」を使った1人鍋。ここでは、脂ののったブリの刺身を、にんにくを効かせたみそ仕立てのスープでいただきますよ！ 刺身なら、表面にサッと火を",
-      "source": "メシ通（ホットペッパーグルメ）",
-      "sourceHomepage": "https://www.hotpepper.jp/mesitsu/",
-      "category": "cooking"
-    },
-    {
-      "title": "600人絶賛！忙しいときのお助けマン「キャベツ焼き」にみんな感動！",
-      "url": "https://news.cookpad.com/articles/66978",
-      "date": "2026-12-10T23:00:00.000Z",
-      "summary": "忙しくて買い物に行けない日や、野菜室のキャベツを使い切りたいときに重宝するお助けメニュー。今回は、肉がなくてもキャベツだけで手軽に作れる「キャベツ焼き」をご紹介します。1.キャベツはせん切りにし...",
-      "source": "クックパッドニュース",
-      "sourceHomepage": "https://news.cookpad.com/",
-      "category": "cooking"
-    },
-    {
-      "title": "日本の妖怪「泥田坊」にちなんだ名がつけられたタイの新種のクモ",
-      "url": "https://karapaia.com/archives/642500.html",
-      "date": "2026-12-10T23:00:00.000Z",
-      "summary": "小さな体にたっぷりの泥をまとい、森の落ち葉の上を動き回るクモがタイのプーケット島で発見された。採集された標本をオランダの研究チームが調べたところ、新種であることが判明した。研究チームは上半身が泥にまみれで田んぼの中から姿を現す、一つ目…",
-      "source": "カラパイア",
-      "sourceHomepage": "https://karapaia.com/",
-      "category": "documentary"
-    },
-    {
-      "title": "Number_i、トリプルA面SGに岸優太Prod.曲を追加したデラックスver.配信決定",
-      "url": "https://ototoy.jp/news/133244",
-      "date": "2026-12-10T23:00:00.000Z",
-      "summary": "Number_iが12月21日（月）に「REBON / BUGS LIFE / DIGITAL GIRL(Deluxe)」を配信限定でリリースすることが決定した",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
-    },
-    {
-      "title": "Yoyou『余裕なりの』断片的な音とアンビエンスをコラージュしたベッドルームポップと浮遊感ある歌が降り注ぐ初フィジカル作 - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46862",
-      "date": "2026-12-10T22:36:00.000Z",
-      "summary": "Yoyou『余裕なりの』断片的な音とアンビエンスをコラージュしたベッドルームポップと浮遊感ある歌が降り注ぐ初フィジカル作",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "Sable Hills『Homura』超攻撃的なメタルを磨き上げながら、和の音色など日本要素を大量導入した4作目 - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46861",
-      "date": "2026-12-10T22:35:00.000Z",
-      "summary": "Sable Hills『Homura』超攻撃的なメタルを磨き上げながら、和の音色など日本要素を大量導入した4作目",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "トリッピー・レッド（Trippie Redd）『NDA』レイジやトラップ、エモ、サンプリングビートまで多様なサウンドで歌心あるラップを駆使 - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46860",
-      "date": "2026-12-10T22:34:00.000Z",
-      "summary": "トリッピー・レッド（Trippie Redd）『NDA』レイジやトラップ、エモ、サンプリングビートまで多様なサウンドで歌心あるラップを駆使",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "ヒラリー・ダフ（Hilary Duff）『Holiday Things』“All You Want For Christmas Is Me”や“Last Christmas”のカバーなど24年ぶりのクリスマス作 - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46859",
-      "date": "2026-12-10T22:33:00.000Z",
-      "summary": "ヒラリー・ダフ（Hilary Duff）『Holiday Things』“All You Want For Christmas Is Me”や“Last Christmas”のカバーなど24年ぶりのク…",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "カロルG（Karol G）『NO ME ARREPIENTO DE SENTIR TANTO』ドレイクと共演したレゲトンやブルーノ・マーズと歌うバラードなど切ない傷心ソングを収録 - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46858",
-      "date": "2026-12-10T22:32:00.000Z",
-      "summary": "カロルG（Karol G）『NO ME ARREPIENTO DE SENTIR TANTO』ドレイクと共演したレゲトンやブルーノ・マーズと歌うバラードなど切ない傷心ソングを収録",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "マーカス・ガッド（Marcus Gad）『For All』野性味満点の野太い歌を聴かせる、無駄を削ぎ落した力強い純正ルーツレゲエ - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46857",
-      "date": "2026-12-10T22:31:00.000Z",
-      "summary": "マーカス・ガッド（Marcus Gad）『For All』野性味満点の野太い歌を聴かせる、無駄を削ぎ落した力強い純正ルーツレゲエ",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "ピエール・ブーレーズ（Pierre Boulez）『コンポーザー、コンダクター、エニグマ』現代音楽の巨匠による革新的傑作から初期指揮までを収録した4CD BOX - レビュー",
-      "url": "https://mikiki.tokyo.jp/articles/-/46856",
-      "date": "2026-12-10T22:30:00.000Z",
-      "summary": "ピエール・ブーレーズ（Pierre Boulez）『コンポーザー、コンダクター、エニグマ』現代音楽の巨匠による革新的傑作から初期指揮までを収録した4CD BOX",
-      "source": "Mikiki（タワーレコード）",
-      "sourceHomepage": "https://mikiki.tokyo.jp/",
-      "category": "music"
-    },
-    {
-      "title": "i-dleソヨン、退社ソング日本語ver.\"声の主\"は川島 明",
-      "url": "https://ototoy.jp/news/133245",
-      "date": "2026-12-10T22:30:00.000Z",
-      "summary": "i-dleのSOYEON(ソヨン)が今年9月に韓国でリリースした初フルアルバムのタイトル曲「'퇴사할게여 (Narr. 기안84)'」英訳(「I’m gonna TOESA (Narr. KIAN84)」)の日本語バージョン「会社、辞めます",
-      "source": "OTOTOY",
-      "sourceHomepage": "https://ototoy.jp/news/",
-      "category": "music"
     }
   ]
 }
